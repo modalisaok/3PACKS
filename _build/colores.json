@@ -1,0 +1,116 @@
+{
+ "remera-rio-unisex": [
+  [
+   "Blanco",
+   "#F4F2EE"
+  ],
+  [
+   "Negro",
+   "#18191B"
+  ],
+  [
+   "Gris melange",
+   "#B8B9BA"
+  ],
+  [
+   "Rojo",
+   "#A93A31"
+  ],
+  [
+   "Azul marino",
+   "#1E2A5C"
+  ],
+  [
+   "Naranja",
+   "#CA5329"
+  ],
+  [
+   "Amarillo",
+   "#D6BB46"
+  ],
+  [
+   "Rosa bb",
+   "#DCB9BF"
+  ],
+  [
+   "Bordó",
+   "#531E28"
+  ],
+  [
+   "Verde militar",
+   "#605F4D"
+  ],
+  [
+   "Arena",
+   "#BB9C7F"
+  ],
+  [
+   "Chocolate",
+   "#5B3E30"
+  ],
+  [
+   "Azul francia",
+   "#2E529C"
+  ],
+  [
+   "Verde pistacho",
+   "#B2C693"
+  ],
+  [
+   "Verde inglés",
+   "#2F493C"
+  ]
+ ],
+ "remera-simon-mujer": [
+  [
+   "Blanco",
+   "#F4F2EE"
+  ],
+  [
+   "Azul marino",
+   "#1F265A"
+  ],
+  [
+   "Rojo",
+   "#AF0A28"
+  ],
+  [
+   "Gris melange",
+   "#B8B9BA"
+  ],
+  [
+   "Negro",
+   "#18191B"
+  ]
+ ],
+ "remera-venecia-unisex": [
+  [
+   "Blanco",
+   "#F4F2EE",
+   "#18191B"
+  ],
+  [
+   "Negro",
+   "#18191B",
+   "#F4F2EE"
+  ]
+ ],
+ "remera-morelia-oversize": [
+  [
+   "Arena",
+   "#C1A07D"
+  ],
+  [
+   "Blanco",
+   "#F4F2EE"
+  ],
+  [
+   "Negro",
+   "#18191B"
+  ],
+  [
+   "Chocolate",
+   "#5F392C"
+  ]
+ ]
+}

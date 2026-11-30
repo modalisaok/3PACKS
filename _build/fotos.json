@@ -1,0 +1,197 @@
+{
+ "spun-manga-corta-unisex": {
+  "photos": [
+   "img/productos/spun-manga-corta-unisex/01.webp"
+  ],
+  "talles": null,
+  "colores": null
+ },
+ "spun-manga-larga-unisex": {
+  "photos": [
+   "img/productos/spun-manga-larga-unisex/01.webp"
+  ],
+  "talles": null,
+  "colores": null
+ },
+ "spun-manga-corta-mujer": {
+  "photos": [
+   "img/productos/spun-manga-corta-mujer/01.webp"
+  ],
+  "talles": null,
+  "colores": null
+ },
+ "spun-manga-larga-mujer": {
+  "photos": [
+   "img/productos/spun-manga-larga-mujer/01.webp"
+  ],
+  "talles": null,
+  "colores": null
+ },
+ "spun-ringer-unisex": {
+  "photos": [
+   "img/productos/spun-ringer-unisex/01.webp",
+   "img/productos/spun-ringer-unisex/02.webp",
+   "img/productos/spun-ringer-unisex/03.webp",
+   "img/productos/spun-ringer-unisex/04.webp"
+  ],
+  "talles": null,
+  "colores": null
+ },
+ "spun-raglan-unisex": {
+  "photos": [
+   "img/productos/spun-raglan-unisex/01.webp"
+  ],
+  "talles": null,
+  "colores": null
+ },
+ "spun-manga-corta-nino": {
+  "photos": [
+   "img/productos/spun-manga-corta-nino/01.webp"
+  ],
+  "talles": null,
+  "colores": null
+ },
+ "spun-manga-larga-nena": {
+  "photos": [
+   "img/productos/spun-manga-larga-nena/01.webp"
+  ],
+  "talles": null,
+  "colores": null
+ },
+ "spun-manga-larga-nene": {
+  "photos": [
+   "img/productos/spun-manga-larga-nene/01.webp"
+  ],
+  "talles": null,
+  "colores": null
+ },
+ "remera-rio-unisex": {
+  "photos": [
+   "img/productos/remera-rio-unisex/01.webp",
+   "img/productos/remera-rio-unisex/02.webp",
+   "img/productos/remera-rio-unisex/03.webp",
+   "img/productos/remera-rio-unisex/04.webp",
+   "img/productos/remera-rio-unisex/05.webp",
+   "img/productos/remera-rio-unisex/06.webp",
+   "img/productos/remera-rio-unisex/07.webp",
+   "img/productos/remera-rio-unisex/08.webp",
+   "img/productos/remera-rio-unisex/09.webp"
+  ],
+  "talles": "img/productos/remera-rio-unisex/talles.webp",
+  "colores": "img/productos/remera-rio-unisex/colores.webp"
+ },
+ "remera-simon-mujer": {
+  "photos": [
+   "img/productos/remera-simon-mujer/01.webp",
+   "img/productos/remera-simon-mujer/02.webp",
+   "img/productos/remera-simon-mujer/03.webp",
+   "img/productos/remera-simon-mujer/04.webp",
+   "img/productos/remera-simon-mujer/05.webp",
+   "img/productos/remera-simon-mujer/06.webp"
+  ],
+  "talles": "img/productos/remera-simon-mujer/talles.webp",
+  "colores": "img/productos/remera-simon-mujer/colores.webp"
+ },
+ "remera-venecia-unisex": {
+  "photos": [
+   "img/productos/remera-venecia-unisex/01.webp",
+   "img/productos/remera-venecia-unisex/02.webp",
+   "img/productos/remera-venecia-unisex/03.webp",
+   "img/productos/remera-venecia-unisex/04.webp",
+   "img/productos/remera-venecia-unisex/05.webp",
+   "img/productos/remera-venecia-unisex/06.webp"
+  ],
+  "talles": "img/productos/remera-venecia-unisex/talles.webp",
+  "colores": "img/productos/remera-venecia-unisex/colores.webp"
+ },
+ "remera-renata-nino": {
+  "photos": [
+   "img/productos/remera-renata-nino/01.webp",
+   "img/productos/remera-renata-nino/02.webp",
+   "img/productos/remera-renata-nino/03.webp",
+   "img/productos/remera-renata-nino/04.webp",
+   "img/productos/remera-renata-nino/05.webp",
+   "img/productos/remera-renata-nino/06.webp",
+   "img/productos/remera-renata-nino/07.webp"
+  ],
+  "talles": "img/productos/remera-renata-nino/talles.webp",
+  "colores": null
+ },
+ "remera-morelia-oversize": {
+  "photos": [
+   "img/productos/remera-morelia-oversize/01.webp",
+   "img/productos/remera-morelia-oversize/02.webp",
+   "img/productos/remera-morelia-oversize/03.webp",
+   "img/productos/remera-morelia-oversize/04.webp",
+   "img/productos/remera-morelia-oversize/05.webp",
+   "img/productos/remera-morelia-oversize/06.webp"
+  ],
+  "talles": "img/productos/remera-morelia-oversize/talles.webp",
+  "colores": "img/productos/remera-morelia-oversize/colores.webp"
+ },
+ "remera-morelia-acidwash": {
+  "photos": [
+   "img/productos/remera-morelia-acidwash/01.webp"
+  ],
+  "talles": "img/productos/remera-morelia-acidwash/talles.webp",
+  "colores": null
+ },
+ "buzo-aurora-unisex": {
+  "photos": [
+   "img/productos/buzo-aurora-unisex/01.webp",
+   "img/productos/buzo-aurora-unisex/02.webp",
+   "img/productos/buzo-aurora-unisex/03.webp",
+   "img/productos/buzo-aurora-unisex/04.webp",
+   "img/productos/buzo-aurora-unisex/05.webp",
+   "img/productos/buzo-aurora-unisex/06.webp",
+   "img/productos/buzo-aurora-unisex/07.webp",
+   "img/productos/buzo-aurora-unisex/08.webp",
+   "img/productos/buzo-aurora-unisex/09.webp"
+  ],
+  "talles": "img/productos/buzo-aurora-unisex/talles.webp",
+  "colores": null
+ },
+ "buzo-felipe-unisex": {
+  "photos": [
+   "img/productos/buzo-felipe-unisex/01.webp",
+   "img/productos/buzo-felipe-unisex/02.webp",
+   "img/productos/buzo-felipe-unisex/03.webp",
+   "img/productos/buzo-felipe-unisex/04.webp",
+   "img/productos/buzo-felipe-unisex/05.webp",
+   "img/productos/buzo-felipe-unisex/06.webp",
+   "img/productos/buzo-felipe-unisex/07.webp",
+   "img/productos/buzo-felipe-unisex/08.webp",
+   "img/productos/buzo-felipe-unisex/09.webp"
+  ],
+  "talles": "img/productos/buzo-felipe-unisex/talles.webp",
+  "colores": null
+ },
+ "conjunto-chaleco-bermuda": {
+  "photos": [
+   "img/productos/conjunto-chaleco-bermuda/01.webp",
+   "img/productos/conjunto-chaleco-bermuda/02.webp",
+   "img/productos/conjunto-chaleco-bermuda/03.webp",
+   "img/productos/conjunto-chaleco-bermuda/04.webp",
+   "img/productos/conjunto-chaleco-bermuda/05.webp",
+   "img/productos/conjunto-chaleco-bermuda/06.webp"
+  ],
+  "talles": null,
+  "colores": null
+ },
+ "sudadera-sin-mangas": {
+  "photos": [
+   "img/productos/sudadera-sin-mangas/01.webp",
+   "img/productos/sudadera-sin-mangas/02.webp"
+  ],
+  "talles": null,
+  "colores": null
+ },
+ "sudadera-acid-wash": {
+  "photos": [
+   "img/productos/sudadera-acid-wash/01.webp"
+  ],
+  "talles": null,
+  "colores": null
+ },
+ "_opiniones": 21
+}
