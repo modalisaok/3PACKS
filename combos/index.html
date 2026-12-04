@@ -61,7 +61,7 @@ h1 em{font-style:normal;color:var(--or)}
 .tag b{color:var(--rust)}
 h2{font-size:clamp(28px,4vw,40px);line-height:1.08;margin:0 0 8px;font-weight:800;text-wrap:balance}
 .sub{color:var(--mut);margin:0 0 26px}
-.combos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.combos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .cb{position:relative;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:22px 20px 20px;display:flex;flex-direction:column;cursor:pointer;text-align:left;color:inherit;transition:border-color .15s,transform .15s}
 .cb:hover{transform:translateY(-3px)}
 .cb:focus-visible{outline:3px solid var(--or);outline-offset:3px}
@@ -154,12 +154,12 @@ label{font-size:14px;font-weight:600;display:block;margin-bottom:4px}
 <div class="fire" id="fire" role="timer" aria-live="off"><svg class="flame" viewBox="0 0 24 32" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffd23f"/><stop offset=".55" stop-color="#ff7a00"/><stop offset="1" stop-color="#e01e00"/></linearGradient></defs><path fill="url(#fg)" d="M12 1c1 6 8 9 8 18a8 8 0 0 1-16 0c0-4 2-7 4-9 0 3 1 5 3 6-1-5 0-10 1-15z"/><path fill="#fff3b0" d="M12 15c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3-1-3-1-5 0-7z"/></svg><span class="fl"><span class="long">La promo termina en</span><span class="short">Termina en</span></span><div class="fc"><b id="cd">0</b><i>d</i><b id="ch">00</b><i>h</i><b id="cm">00</b><i>m</i><b id="cs">00</b><i>s</i></div><svg class="flame" viewBox="0 0 24 32" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffd23f"/><stop offset=".55" stop-color="#ff7a00"/><stop offset="1" stop-color="#e01e00"/></linearGradient></defs><path fill="url(#fg)" d="M12 1c1 6 8 9 8 18a8 8 0 0 1-16 0c0-4 2-7 4-9 0 3 1 5 3 6-1-5 0-10 1-15z"/><path fill="#fff3b0" d="M12 15c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3-1-3-1-5 0-7z"/></svg></div>
 <div class="top">MODALISA</div>
 <div class="strip" aria-hidden="true"><div id="mq"></div></div>
-<div class="end" id="end">La promo de noviembre terminó. Escribinos igual y te pasamos los precios vigentes.</div>
+<div class="end" id="end">La promo de diciembre terminó. Escribinos igual y te pasamos los precios vigentes.</div>
 
 <section class="hero band">
  <div class="wrap hgrid">
   <div>
-   <span class="kick">Últimos días del mes</span>
+   <span class="kick">Promo Emprendedor · Solo diciembre</span>
    <h1>Combos <em>MODALISA</em> a precio fábrica</h1>
    <p class="mix">Combiná tu pedido como quieras</p>
    <p class="lead">Remeras de algodón 24/1 premium extra suaves, listas para estampar. Elegí tu combo, armalo con tus colores y talles, y reservalo antes de que cierre el mes.</p>
@@ -168,7 +168,7 @@ label{font-size:14px;font-weight:600;display:block;margin-bottom:4px}
   <div class="photos">
    <img src="img/rack.jpg" alt="Perchero con remeras MODALISA de todos los colores"><img src="img/colores.jpg" alt="Remeras MODALISA de colores apiladas">
   <details class="mues" style="grid-column:1/-1;margin-top:0" id="muestra">
-   <summary><span><b>Colores disponibles</b><small>Tocá para ver los 14 colores unisex y 5 de mujer</small></span><i aria-hidden="true">+</i></summary>
+   <summary><span><b>Colores disponibles</b><small>Tocá para ver los 14 colores unisex y 4 de mujer</small></span><i aria-hidden="true">+</i></summary>
    <div class="mbody">
    <h3>Remeras unisex <span>· S al XXL</span></h3>
    <div class="mg" id="mgU"></div>
@@ -183,7 +183,7 @@ label{font-size:14px;font-weight:600;display:block;margin-bottom:4px}
 <section class="band" id="combos">
  <div class="wrap">
   <h2>Elegí tu combo</h2>
-  <p class="sub">Pedí la cantidad que quieras, de 6 a 200 remeras: el precio por unidad depende del total que lleves. Podés surtir colores, talles y modelos.</p>
+  <p class="sub">Pedí la cantidad que quieras, desde 12 remeras: el precio por unidad depende del total que lleves (17 remeras van a precio de combo 12, 38 a precio de combo 20). Podés surtir colores, talles y modelos.</p>
   <div class="combos" id="cgrid"></div>
   <div class="cblock"><div class="chead"><h3>Remeras unisex <span>· S al XXL</span></h3><div class="navs"><button type="button" class="nav prev" aria-label="Anterior">‹</button><button type="button" class="nav next" aria-label="Siguiente">›</button></div></div>
    <div class="car " tabindex="0"><figure><img src="img/unisex-1.jpg" alt="Remera unisex MODALISA puesta" loading="lazy"></figure><figure><img src="img/unisex-2.jpg" alt="Remera unisex MODALISA puesta" loading="lazy"></figure><figure><img src="img/unisex-3.jpg" alt="Remera unisex MODALISA puesta" loading="lazy"></figure><figure><img src="img/unisex-4.jpg" alt="Remera unisex MODALISA puesta" loading="lazy"></figure><figure><img src="img/unisex-5.jpg" alt="Remera unisex MODALISA puesta" loading="lazy"></figure></div></div>
@@ -222,22 +222,21 @@ label{font-size:14px;font-weight:600;display:block;margin-bottom:4px}
 <section class="close band">
  <div class="wrap">
   <p class="q">"Estuvimos en tu lugar, sabemos lo que necesitás."</p>
-  <p>Válido hasta el 30 de noviembre o hasta agotar stock · WhatsApp 11 2849-2979</p>
+  <p>Válido hasta el 31 de diciembre o hasta agotar stock · WhatsApp 11 2849-2979</p>
  </div>
 </section>
 
 <script>
 {
 const TIERS=[
- {min:6,max:9,n:'Combo Prueba',u:9150},
- {min:10,max:19,n:'Combo Arranque',u:8330},
- {min:20,max:49,n:'Combo Emprendedor',u:7690,b:'El más elegido'},
- {min:50,max:200,n:'Combo Marca',u:7450,b:'Mejor precio'}];
-const MINQ=6,MAXQ=200;
+ {min:12,max:19,n:'Combo 12',u:8330},
+ {min:20,max:49,n:'Combo 20',u:7840,b:'El más elegido'},
+ {min:50,max:1000,n:'Combo 50',u:7590,b:'Mejor precio'}];
+const MINQ=12,MAXQ=1000;
 const UNI=[['Blanco'],['Negro'],['Gris melange'],['Rojo'],['Azul marino'],['Naranja'],['Amarillo'],['Rosa BB'],['Bordó'],['Verde militar'],['Arena'],['Chocolate'],['Verde pistacho'],['Verde inglés']];
-const MUJ=[['Blanco'],['Negro'],['Gris melange'],['Rojo'],['Azul marino']];
+const MUJ=[['Blanco'],['Negro'],['Gris melange'],['Rojo']];
 const TU=['S','M','L','XL','XXL'],TM=['S','M','L','XL'];
-const END=new Date('2026-11-30T23:59:59-03:00').getTime();
+const END=new Date('2026-12-31T23:59:59-03:00').getTime();
 const $=id=>document.getElementById(id);
 const ars=n=>'$'+n.toLocaleString('es-AR');
 const slug=n=>n.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
@@ -245,10 +244,10 @@ const tile=(p,l)=>l.map(c=>`<figure><img src="img/${p}-${slug(c[0])}.jpg" alt="R
 $('mgU').innerHTML=tile('c',UNI);$('mgM').innerHTML=tile('w',MUJ);
 let rows=[];
 
-$('mq').innerHTML=Array(2).fill(['Últimos días del mes','Combos MODALISA','Precios de noviembre','Hasta el 30/11','Envíos a todo el país','Tu pedido en 24 hs'].map(t=>'<span>'+t+'</span>').join('<span>•</span>')+'<span>•</span>').join('');
+$('mq').innerHTML=Array(2).fill(['Promo Emprendedor','Solo diciembre','Combos MODALISA','Hasta el 31/12','Envíos a todo el país','Tu pedido en 24 hs'].map(t=>'<span>'+t+'</span>').join('<span>•</span>')+'<span>•</span>').join('');
 
 const base=TIERS[0].u;
-$('cgrid').innerHTML=TIERS.map((c,i)=>`<button type="button" class="cb" data-i="${i}" aria-pressed="false">${c.b?`<span class="badge">${c.b}</span>`:''}<span class="nm">${c.n}</span><span class="qty">${c.min} a ${c.max} <small>remeras</small></span><span class="unit">${ars(c.u)} <small>c/u</small></span><span class="tot">Ej: ${c.min} remeras = ${ars(c.min*c.u)}</span>${c.u<base?`<span class="save">Ahorrás ${ars(base-c.u)} por remera</span>`:'<span class="save" style="color:var(--mut)">Para probar la calidad</span>'}<span class="pick"><span>Elegir este combo</span></span></button>`).join('');
+$('cgrid').innerHTML=TIERS.map((c,i)=>`<button type="button" class="cb" data-i="${i}" aria-pressed="false">${c.b?`<span class="badge">${c.b}</span>`:''}<span class="nm">${c.n}</span><span class="qty">${c.max>=1000?c.min+'+':c.min+' a '+c.max} <small>remeras</small></span><span class="unit">${ars(c.u)} <small>c/u</small></span><span class="tot">Ej: ${c.min} remeras = ${ars(c.min*c.u)}</span>${c.u<base?`<span class="save">Ahorrás ${ars(base-c.u)} por remera</span>`:'<span class="save" style="color:var(--mut)">Para arrancar tu marca</span>'}<span class="pick"><span>Elegir este combo</span></span></button>`).join('');
 
 const totalQ=()=>rows.reduce((a,r)=>a+r.q,0);
 const tierOf=q=>[...TIERS].reverse().find(t=>q>=t.min)||null;
