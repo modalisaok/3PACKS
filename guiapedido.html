@@ -65,6 +65,13 @@ td:first-child{text-align:left;font-weight:700}
 .pills button.on{background:var(--ink);color:#fff}
 .pills input{width:90px;font:inherit;font-weight:700;font-size:15px;padding:8px 12px;border-radius:20px;border:2px solid var(--ink);background:#fff}
 .res{margin-top:12px;font-size:13px;opacity:.7}
+.qrow{display:flex;gap:12px;align-items:center;margin:6px 0 8px}
+.qrow input{width:110px;font:inherit;font-size:24px;font-weight:800;padding:8px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);text-align:center}
+.qrow input:focus{outline:none;border-color:var(--or)}
+.combo{flex:1;font-size:14px;line-height:1.35}
+.combo b{display:block;font-size:17px;color:var(--or)}
+.combo.warn b{color:#b3261e}
+.rng{font-size:12px;opacity:.6;margin-bottom:14px}
 .cta{background:var(--or);color:#fff;text-align:center}
 .cta h2{margin-top:0}
 .btn{display:block;background:#fff;color:var(--ink);text-decoration:none;font-weight:800;font-size:17px;padding:16px 20px;border-radius:12px;margin-top:14px;text-align:center}
@@ -84,7 +91,7 @@ td:first-child{text-align:left;font-weight:700}
   <h1>Cuántas remeras de <span class="or">cada talle</span> pedir</h1>
   <p class="sub">Cómo armar tu primera tanda y cómo reponer la segunda sin quedarte sin los talles que más salen.</p>
   <h3 class="or">En esta guía</h3>
-  <div class="q"><b>1</b><p><strong>Tu primera tanda</strong>La curva de talles base para 20 y 50 remeras.</p></div>
+  <div class="q"><b>1</b><p><strong>Tu primera tanda</strong>La curva de talles base para 12, 20 y 50 remeras.</p></div>
   <div class="q"><b>2</b><p><strong>El error al reponer</strong>Por qué "lo que más se vendió" te puede engañar.</p></div>
   <div class="q"><b>3</b><p><strong>El método + calculadora</strong>Cargás lo que vendiste y te dice cuánto pedir.</p></div>
   <p class="quote">"ESTUVIMOS EN TU LUGAR, SABEMOS LO QUE NECESITÁS."</p>
@@ -94,6 +101,9 @@ td:first-child{text-align:left;font-weight:700}
   <span class="tag">PASO 1</span>
   <h2>Tu primera tanda: <span class="or">la curva base</span></h2>
   <div class="box"><p><strong>Regla de oro:</strong> el medio de la curva se lleva la mayor parte. M, L y XL son más de 3 de cada 4 remeras.</p></div>
+  <h3>Si pedís 12 remeras</h3>
+  <div class="sizes"><div style="height:25%">1</div><div style="height:75%">3</div><div class="hot" style="height:100%">4</div><div style="height:75%">3</div><div style="height:25%">1</div></div>
+  <div class="slab"><span>S</span><span>M</span><span>L</span><span>XL</span><span>XXL</span></div>
   <h3>Si pedís 20 remeras</h3>
   <div class="sizes"><div style="height:40%">2</div><div style="height:83%">5</div><div class="hot" style="height:100%">6</div><div style="height:83%">5</div><div style="height:40%">2</div></div>
   <div class="slab"><span>S</span><span>M</span><span>L</span><span>XL</span><span>XXL</span></div>
@@ -148,12 +158,8 @@ td:first-child{text-align:left;font-weight:700}
   <h2>Calculá tu <span class="or">próxima tanda</span></h2>
   <p>Cargá cuánto vendiste de cada talle <strong>hasta el día en que se agotó el primero</strong>.</p>
   <h3>¿Cuántas remeras vas a pedir?</h3>
-  <div class="pills" id="qty">
-    <button type="button" data-n="20">20</button>
-    <button type="button" data-n="50" class="on">50</button>
-    <button type="button" data-n="100">100</button>
-    <input type="number" inputmode="numeric" min="1" placeholder="Otra" id="custom" aria-label="Otra cantidad">
-  </div>
+  <div class="qrow"><input type="number" inputmode="numeric" min="12" value="50" id="qn" aria-label="Cantidad de remeras"><div class="combo" id="combo"></div></div>
+  <p class="rng">x12 a 19 · $8.330 c/u &nbsp;·&nbsp; x20 a 49 · $7.840 c/u &nbsp;·&nbsp; x50 o más · $7.590 c/u</p>
   <div class="calc">
     <div class="rh"><span>Talle</span><span>Vendidas</span><span>Pedir</span></div>
     <div id="rows"></div>
@@ -165,7 +171,9 @@ td:first-child{text-align:left;font-weight:700}
 
 <section class="cta">
   <h2>¿Armamos tu segunda tanda?</h2>
-  <p>Fábrica de remeras lisas · algodón 100% · +14 colores · envíos a todo el país.</p>
+  <p>Promo Emprendedor · solo diciembre</p>
+  <p style="font-size:19px;font-weight:800;margin-top:8px;line-height:1.5">x12 · $8.330 c/u<br>x20 · $7.840 c/u<br>x50 · $7.590 c/u</p>
+  <p style="margin-top:6px">Remeras de algodón 24/1 premium · unisex S al XXL y mujer S al XL · envíos a todo el país.</p>
   <a class="btn wa" id="wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA!%20Vi%20la%20gu%C3%ADa%20de%20pedido%20y%20quiero%20armar%20mi%20tanda" target="_blank" rel="noopener">Pedí tu combo por WhatsApp</a>
   <a class="btn" href="https://www.modalisa.com.ar/combos" target="_blank" rel="noopener">Ver combos</a>
   <a class="btn ig" href="https://www.instagram.com/modalisa.ok/" target="_blank" rel="noopener">Seguinos en Instagram</a>
@@ -196,14 +204,19 @@ td:first-child{text-align:left;font-weight:700}
     }
     S.forEach(function(s,i){document.getElementById("o"+s).textContent=out[i]});
     res.textContent=t>0?("Vendiste "+t+" con todos los talles en stock → tu tanda de "+N+": "+S.map(function(s,i){return out[i]+" "+s}).join(" · ")):"Cargá tus ventas para ver el resultado.";
-    var msg="Hola MODALISA! Vi la guía de pedido y quiero armar mi tanda de "+N+" remeras: "+S.map(function(s,i){return out[i]+" "+s}).join(", ");
+    var msg="Hola MODALISA! Vi la guía de pedido y quiero armar mi tanda de "+N+" remeras (promo diciembre): "+S.map(function(s,i){return out[i]+" "+s}).join(", ");
     document.getElementById("wa").href="https://wa.me/5491128492979?text="+encodeURIComponent(msg);
   }
   rows.addEventListener("input",calc);
-  var btns=document.querySelectorAll("#qty button"), cu=document.getElementById("custom");
-  btns.forEach(function(b){b.addEventListener("click",function(){btns.forEach(function(x){x.classList.remove("on")});b.classList.add("on");cu.value="";N=+b.dataset.n;calc()})});
-  cu.addEventListener("input",function(){var n=parseInt(cu.value,10);if(n>0){btns.forEach(function(x){x.classList.remove("on")});N=n;calc()}});
-  calc();
+  var qn=document.getElementById("qn"), cb=document.getElementById("combo");
+  function ars(n){return "$"+n.toLocaleString("es-AR")}
+  function tier(n){return n>=50?{n:"Combo 50",u:7590}:n>=20?{n:"Combo 20",u:7840}:n>=12?{n:"Combo 12",u:8330}:null}
+  function setN(){var n=parseInt(qn.value,10)||0, t=tier(n);
+    if(t){N=n;cb.className="combo";cb.innerHTML="<b>"+t.n+" · "+ars(t.u)+" c/u</b>Total: "+ars(n*t.u)}
+    else{N=Math.max(n,1);cb.className="combo warn";cb.innerHTML="<b>Mínimo 12 remeras</b>Desde 12 entrás en el combo"}
+    calc()}
+  qn.addEventListener("input",setN);
+  setN();
 })();
 </script>
 </body>
