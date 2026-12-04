@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía gratis: cuántas remeras de cada talle pedir · MODALISA</title>
+<meta name="description" content="Cómo armar tu primera y tu segunda tanda de remeras sin quedarte sin talles. Con calculadora. Guía gratis de MODALISA, fábrica de remeras lisas.">
+<meta property="og:title" content="Guía gratis: cuántas remeras de cada talle pedir">
+<meta property="og:description" content="Reponé por velocidad, no por cantidad. Con calculadora de talles. Por MODALISA.">
+<meta name="theme-color" content="#15141E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#15141E;--or:#FF601E;--cream:#F6F3EE;--card:#24232f}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto}
+section{padding:36px 22px}
+.dark{background:var(--ink);color:#fff}
+.or{color:var(--or)}
+.tag{display:inline-block;background:var(--or);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;letter-spacing:1.5px;border-radius:3px}
+h1{font-size:clamp(32px,9vw,44px);line-height:1.02;font-weight:800;text-transform:uppercase;margin:18px 0 12px}
+h2{font-size:clamp(26px,7vw,34px);line-height:1.05;font-weight:800;text-transform:uppercase;margin:14px 0 16px}
+h3{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin:22px 0 10px}
+p,li{font-size:15px;line-height:1.55}
+.sub{font-size:16px;opacity:.85}
+.q{display:flex;gap:12px;margin-bottom:14px}
+.q b{background:var(--or);color:#fff;min-width:28px;height:28px;border-radius:50%;font-size:14px;display:flex;align-items:center;justify-content:center}
+.q strong{display:block;font-size:16px}
+.box{border:2px solid var(--ink);border-radius:10px;padding:12px 14px;margin-bottom:10px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td{padding:9px 0;border-bottom:1px dashed #c9c4bb;vertical-align:top;text-align:center}
+td:first-child{text-align:left;font-weight:700}
+.hd td{font-size:11px;font-weight:700;opacity:.55;text-transform:uppercase;border-bottom:2px solid var(--ink)}
+.dark td{border-bottom-color:#3a3946}.dark .hd td{border-bottom-color:#fff;opacity:.6}
+.small{font-size:12px;opacity:.6;display:block}
+.tot td{border:none;font-size:16px;font-weight:800;padding-top:12px}
+.hot{color:var(--or);font-weight:800}
+.out{display:inline-block;background:var(--or);color:#fff;font-size:10px;font-weight:700;letter-spacing:1px;padding:2px 6px;border-radius:3px}
+.sizes{display:flex;gap:7px;align-items:flex-end;height:110px;margin:8px 0 6px}
+.sizes div{flex:1;background:var(--ink);color:#fff;font-size:15px;font-weight:700;text-align:center;border-radius:5px 5px 0 0;padding-top:6px}
+.sizes div.hot{background:var(--or);color:#fff}
+.dark .sizes div{background:#3a3946}.dark .sizes div.hot{background:var(--or)}
+.slab{display:flex;gap:7px}.slab span{flex:1;text-align:center;font-size:14px;font-weight:700}
+.cons{background:var(--ink);color:#fff;border-radius:10px;padding:16px;margin-top:22px}
+.cons p{margin-top:10px}.cons strong{color:var(--or)}
+.tip{display:flex;gap:14px;margin-bottom:16px}
+.tip b{font-size:26px;font-weight:800;color:var(--or);line-height:1;min-width:34px}
+.tip strong{display:block;font-size:16px;margin-bottom:2px}
+.nn{border:2px solid var(--or);border-radius:10px;padding:16px;margin-top:10px}
+.big{font-size:22px;font-weight:800;line-height:1.15;margin-top:8px}
+.calc{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:16px}
+.row{display:grid;grid-template-columns:52px 1fr 64px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed #c9c4bb}
+.row:last-child{border:none}
+.row label{font-weight:800;font-size:16px}
+.row input{width:100%;font:inherit;font-size:17px;font-weight:700;padding:9px 10px;border:2px solid #d6d1c8;border-radius:8px;background:var(--cream);color:var(--ink)}
+.row input:focus{outline:none;border-color:var(--or)}
+.row output{font-size:22px;font-weight:800;color:var(--or);text-align:right}
+.rh{display:grid;grid-template-columns:52px 1fr 64px;gap:10px;font-size:11px;font-weight:700;opacity:.55;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.rh span:last-child{text-align:right}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
+.pills button{font:inherit;font-weight:700;font-size:15px;padding:8px 16px;border-radius:20px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+.pills button.on{background:var(--ink);color:#fff}
+.pills input{width:90px;font:inherit;font-weight:700;font-size:15px;padding:8px 12px;border-radius:20px;border:2px solid var(--ink);background:#fff}
+.res{margin-top:12px;font-size:13px;opacity:.7}
+.cta{background:var(--or);color:#fff;text-align:center}
+.cta h2{margin-top:0}
+.btn{display:block;background:#fff;color:var(--ink);text-decoration:none;font-weight:800;font-size:17px;padding:16px 20px;border-radius:12px;margin-top:14px;text-align:center}
+.btn.wa{background:#25D366;color:#fff}
+.btn.ig{background:var(--ink);color:#fff}
+.foot{text-align:center;font-size:12px;font-weight:600;letter-spacing:1px;opacity:.6;padding:22px}
+.float{position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:9}
+.float svg{width:32px;height:32px;fill:#fff}
+.quote{font-size:13px;font-weight:700;letter-spacing:1px;opacity:.6;margin-top:26px}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<section class="dark">
+  <span class="tag">GUÍA GRATIS · MODALISA</span>
+  <h1>Cuántas remeras de <span class="or">cada talle</span> pedir</h1>
+  <p class="sub">Cómo armar tu primera tanda y cómo reponer la segunda sin quedarte sin los talles que más salen.</p>
+  <h3 class="or">En esta guía</h3>
+  <div class="q"><b>1</b><p><strong>Tu primera tanda</strong>La curva de talles base para 20 y 50 remeras.</p></div>
+  <div class="q"><b>2</b><p><strong>El error al reponer</strong>Por qué "lo que más se vendió" te puede engañar.</p></div>
+  <div class="q"><b>3</b><p><strong>El método + calculadora</strong>Cargás lo que vendiste y te dice cuánto pedir.</p></div>
+  <p class="quote">"ESTUVIMOS EN TU LUGAR, SABEMOS LO QUE NECESITÁS."</p>
+</section>
+
+<section>
+  <span class="tag">PASO 1</span>
+  <h2>Tu primera tanda: <span class="or">la curva base</span></h2>
+  <div class="box"><p><strong>Regla de oro:</strong> el medio de la curva se lleva la mayor parte. M, L y XL son más de 3 de cada 4 remeras.</p></div>
+  <h3>Si pedís 20 remeras</h3>
+  <div class="sizes"><div style="height:40%">2</div><div style="height:83%">5</div><div class="hot" style="height:100%">6</div><div style="height:83%">5</div><div style="height:40%">2</div></div>
+  <div class="slab"><span>S</span><span>M</span><span>L</span><span>XL</span><span>XXL</span></div>
+  <h3>Si pedís 50 remeras</h3>
+  <div class="sizes"><div style="height:36%">5</div><div style="height:87%">13</div><div class="hot" style="height:100%">15</div><div style="height:80%">12</div><div style="height:36%">5</div></div>
+  <div class="slab"><span>S</span><span>M</span><span>L</span><span>XL</span><span>XXL</span></div>
+  <div class="cons"><span class="tag">CONSEJO</span>
+    <p>Esta curva es un punto de partida. <strong>Tu público real</strong> te la va a corregir con la primera venta. Para eso es el paso 2.</p></div>
+</section>
+
+<section style="background:#EFEAE2">
+  <span class="tag">PASO 2</span>
+  <h2>El error al <span class="or">reponer</span></h2>
+  <p>Hiciste 50 remeras. Un mes después mirás cuánto vendiste de cada talle:</p>
+  <h3>Tu primera tanda, al mes</h3>
+  <table>
+    <tr class="hd"><td>Talle</td><td>Tenías</td><td>Vendiste</td><td></td></tr>
+    <tr><td>S</td><td>6</td><td>5</td><td></td></tr>
+    <tr><td>M</td><td>10</td><td>10</td><td><span class="out">AGOTÓ DÍA 5</span></td></tr>
+    <tr><td>L</td><td>16</td><td class="hot">16</td><td><span class="out">AGOTÓ DÍA 10</span></td></tr>
+    <tr><td>XL</td><td>12</td><td>8</td><td></td></tr>
+    <tr><td>XXL</td><td>6</td><td>3</td><td></td></tr>
+  </table>
+  <div class="box" style="margin-top:16px"><p>Parece que el <strong>L</strong> es el que más sale, así que pedirías más L.<br><strong class="or">Error.</strong> El M se agotó el día 5. Vendió 10 porque <strong>tenías 10</strong>, no porque se vendieran solo 10.</p></div>
+  <div class="cons"><span class="tag">LA CLAVE</span>
+    <p class="big">Cuando un talle se agota, <span class="or">deja de contar.</span></p>
+    <p>Comparar el total del mes no sirve: cada talle estuvo a la venta una cantidad distinta de días.</p></div>
+</section>
+
+<section class="dark">
+  <span class="tag">PASO 3</span>
+  <h2>El método: <span class="or">reponé por velocidad</span></h2>
+  <div class="tip"><b>01</b><p><strong>Anotá el día del primer agotado</strong>El día en que se terminó el primer talle (en el ejemplo, el M en el día 5).</p></div>
+  <div class="tip"><b>02</b><p><strong>Contá las ventas hasta ese día</strong>Solo esos días tenías todos los talles. Ahí ves la demanda real.</p></div>
+  <div class="tip"><b>03</b><p><strong>Llevá esa proporción a la tanda nueva</strong>Regla de 3 a la cantidad que vas a pedir.</p></div>
+  <h3 class="or">El ejemplo resuelto</h3>
+  <table>
+    <tr class="hd"><td>Talle</td><td>Vendidas en 5 días</td><td>Tanda 2 (×2)</td></tr>
+    <tr><td>S</td><td>2</td><td>4</td></tr>
+    <tr><td>M</td><td>10</td><td class="hot">20</td></tr>
+    <tr><td>L</td><td>8</td><td>16</td></tr>
+    <tr><td>XL</td><td>3</td><td>6</td></tr>
+    <tr><td>XXL</td><td>2</td><td>4</td></tr>
+    <tr class="tot"><td>TOTAL</td><td>25</td><td class="hot">50</td></tr>
+  </table>
+  <div class="nn" style="margin-top:20px"><span class="tag">RESULTADO</span>
+    <p style="margin-top:10px">Pedís <strong class="or">el doble de M</strong> que en la primera tanda, y no más L. Con la intuición hubieras repetido el error.</p></div>
+</section>
+
+<section>
+  <span class="tag">CALCULADORA</span>
+  <h2>Calculá tu <span class="or">próxima tanda</span></h2>
+  <p>Cargá cuánto vendiste de cada talle <strong>hasta el día en que se agotó el primero</strong>.</p>
+  <h3>¿Cuántas remeras vas a pedir?</h3>
+  <div class="pills" id="qty">
+    <button type="button" data-n="20">20</button>
+    <button type="button" data-n="50" class="on">50</button>
+    <button type="button" data-n="100">100</button>
+    <input type="number" inputmode="numeric" min="1" placeholder="Otra" id="custom" aria-label="Otra cantidad">
+  </div>
+  <div class="calc">
+    <div class="rh"><span>Talle</span><span>Vendidas</span><span>Pedir</span></div>
+    <div id="rows"></div>
+    <p class="res" id="res"></p>
+  </div>
+  <div class="cons"><span class="tag">TIP</span>
+    <p>Anotá en el celular <strong>cada venta con su talle y su fecha</strong>. Con eso hacés esta cuenta en 1 minuto.</p></div>
+</section>
+
+<section class="cta">
+  <h2>¿Armamos tu segunda tanda?</h2>
+  <p>Fábrica de remeras lisas · algodón 100% · +14 colores · envíos a todo el país.</p>
+  <a class="btn wa" id="wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA!%20Vi%20la%20gu%C3%ADa%20de%20pedido%20y%20quiero%20armar%20mi%20tanda" target="_blank" rel="noopener">Pedí tu combo por WhatsApp</a>
+  <a class="btn" href="https://www.modalisa.com.ar/combos" target="_blank" rel="noopener">Ver combos</a>
+  <a class="btn ig" href="https://www.instagram.com/modalisa.ok/" target="_blank" rel="noopener">Seguinos en Instagram</a>
+</section>
+
+<p class="foot">MODALISA · Lomas del Mirador, Buenos Aires · WhatsApp 11-2849-2979</p>
+</main>
+
+<a class="float" href="https://wa.me/5491128492979?text=Hola%20MODALISA!%20Vi%20la%20gu%C3%ADa%20de%20pedido%20y%20tengo%20una%20consulta" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.3z"/></svg></a>
+
+<script>
+(function(){
+  var S=["S","M","L","XL","XXL"], ex={S:2,M:10,L:8,XL:3,XXL:2}, N=50;
+  var rows=document.getElementById("rows"), res=document.getElementById("res");
+  S.forEach(function(s){
+    var r=document.createElement("div");r.className="row";
+    r.innerHTML='<label for="v'+s+'">'+s+'</label><input id="v'+s+'" type="number" inputmode="numeric" min="0" value="'+ex[s]+'"><output id="o'+s+'">0</output>';
+    rows.appendChild(r);
+  });
+  function calc(){
+    var v=S.map(function(s){return Math.max(0,parseFloat(document.getElementById("v"+s).value)||0)});
+    var t=v.reduce(function(a,b){return a+b},0), out=S.map(function(){return 0});
+    if(t>0){
+      var raw=v.map(function(x){return x*N/t}), fl=raw.map(Math.floor), left=N-fl.reduce(function(a,b){return a+b},0);
+      var ord=raw.map(function(x,i){return [x-Math.floor(x),i]}).sort(function(a,b){return b[0]-a[0]});
+      for(var k=0;k<left;k++)fl[ord[k][1]]++;
+      out=fl;
+    }
+    S.forEach(function(s,i){document.getElementById("o"+s).textContent=out[i]});
+    res.textContent=t>0?("Vendiste "+t+" con todos los talles en stock → tu tanda de "+N+": "+S.map(function(s,i){return out[i]+" "+s}).join(" · ")):"Cargá tus ventas para ver el resultado.";
+    var msg="Hola MODALISA! Vi la guía de pedido y quiero armar mi tanda de "+N+" remeras: "+S.map(function(s,i){return out[i]+" "+s}).join(", ");
+    document.getElementById("wa").href="https://wa.me/5491128492979?text="+encodeURIComponent(msg);
+  }
+  rows.addEventListener("input",calc);
+  var btns=document.querySelectorAll("#qty button"), cu=document.getElementById("custom");
+  btns.forEach(function(b){b.addEventListener("click",function(){btns.forEach(function(x){x.classList.remove("on")});b.classList.add("on");cu.value="";N=+b.dataset.n;calc()})});
+  cu.addEventListener("input",function(){var n=parseInt(cu.value,10);if(n>0){btns.forEach(function(x){x.classList.remove("on")});N=n;calc()}});
+  calc();
+})();
+</script>
+</body>
+</html>
