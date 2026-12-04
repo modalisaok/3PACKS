@@ -1,306 +1,362 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es-AR" data-root="">
 <head>
 <meta charset="utf-8">
-<meta name="format-detection" content="telephone=no">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Combos MODALISA</title>
+<title>MODALISA · Fábrica de remeras y buzos lisos por mayor sin etiqueta</title>
+<meta name="description" content="Fabricamos remeras, buzos y prendas lisas sin etiqueta para emprendedores, estampadores DTF, serigrafistas, sublimadores y marcas. Precios mayoristas por volumen. Consultá por WhatsApp.">
+<link rel="canonical" href="https://modalisa.com.ar/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MODALISA">
+<meta property="og:title" content="MODALISA · Fábrica de remeras y buzos lisos por mayor sin etiqueta">
+<meta property="og:description" content="Fabricamos remeras, buzos y prendas lisas sin etiqueta para emprendedores, estampadores DTF, serigrafistas, sublimadores y marcas. Precios mayoristas por volumen. Consultá por WhatsApp.">
+<meta property="og:url" content="https://modalisa.com.ar/">
+<meta property="og:image" content="https://modalisa.com.ar/img/marca/og-modalisa.jpg">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111111">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-/* VOICE: urgente pero prolijo, voz de fabricante que habla de igual a igual
-   IDEA: la etiqueta de liquidación colgada del perchero, con reloj corriendo
-   PICTURE: tira de fotos reales + reloj grande de cuenta regresiva
-   COLOUR and TYPE: tinta #15141E dominante, óxido #B85C3C de soporte, naranja #FF601E como acento; Poppins
-   LAYOUT: hero oscuro con reloj, 4 combos en grilla, armador del pedido en una columna, cierre a WhatsApp */
-:root{color-scheme:light dark;--ink:#15141E;--ink2:#1f1d2b;--rust:#B85C3C;--or:#FF601E;--cream:light-dark(#F7F3EE,#121119);--card:light-dark(#fff,#1c1a26);--tx:light-dark(#15141E,#f2eee8);--mut:light-dark(#6b6670,#a7a2ad);--line:light-dark(#e6dfd6,#2c2a37)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:60px}
-body{margin:0;background:var(--cream);color:var(--tx);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-button,input,select{font:inherit}
-.fire{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:center;gap:10px;padding:9px 12px;color:#fff;font-weight:700;font-size:15px;background:linear-gradient(90deg,#6e0b05,#c81e05,#ff5a00,#ffa200,#ff5a00,#c81e05,#6e0b05);background-size:300% 100%;animation:burn 7s linear infinite;box-shadow:0 4px 20px rgba(255,80,0,.45);text-shadow:0 1px 2px rgba(0,0,0,.45);transition:padding .25s}
-.fire.sc{padding:5px 12px}
-.fire.over{animation:none;background:#444}
-@keyframes burn{to{background-position:300% 0}}
-.fc{display:flex;align-items:baseline}
-.fc b{background:rgba(30,8,2,.72);border-radius:7px;padding:2px 7px;min-width:36px;text-align:center;font-variant-numeric:tabular-nums;font-size:19px;line-height:1.3;box-shadow:inset 0 -2px 0 rgba(255,140,0,.6)}
-.fc i{font-style:normal;font-size:12px;opacity:.9;margin:0 6px 0 3px}
-.fc i:last-child{margin-right:0}
-.flame{width:16px;height:22px;flex:none;transform-origin:50% 100%;animation:flick 1.2s ease-in-out infinite alternate;filter:drop-shadow(0 0 6px rgba(255,170,0,.8))}
-@keyframes flick{0%{transform:scale(1,1) rotate(-2deg)}50%{transform:scale(.94,1.06) rotate(2deg)}100%{transform:scale(1.04,.96) rotate(-1deg)}}
-.fl .short{display:none}
-@media(max-width:460px){.fl .long{display:none}.fl .short{display:inline}.fire{gap:7px;font-size:14px}.fc b{min-width:30px;font-size:17px;padding:2px 5px}.fc i{margin:0 4px 0 2px}.fire .flame:last-child{display:none}}
-@media(prefers-reduced-motion:reduce){.fire,.flame{animation:none}}
-.top{background:var(--ink);color:#fff;text-align:center;padding:14px 16px;font-weight:800;letter-spacing:.06em;font-size:20px}
-.strip{background:var(--or);color:#15141E;font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden}
-.strip div{display:inline-block;padding:8px 0;animation:mq 28s linear infinite}
-.strip span{margin:0 22px}
-@keyframes mq{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.strip div{animation:none}}
-.hero{background:var(--ink);color:#fff}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.kick{display:inline-block;background:var(--rust);color:#fff;font-weight:600;font-size:14px;padding:6px 14px;border-radius:99px}
-h1{font-size:clamp(38px,6vw,64px);line-height:1.02;margin:16px 0 12px;font-weight:800;text-wrap:balance}
-h1 em{font-style:normal;color:var(--or)}
-.mix{margin:-2px 0 14px;font-size:clamp(19px,2.4vw,24px);font-weight:700;color:var(--or)}
-.lead{font-size:17px;color:#d8d4dc;max-width:34em;margin:0 0 22px}
-.clock{display:flex;gap:10px;flex-wrap:wrap}
-.clock div{background:#24222f;border:1px solid #34313f;border-radius:14px;padding:10px 0;width:clamp(68px,9vw,88px);text-align:center}
-.clock b{display:block;font-size:clamp(28px,4vw,40px);line-height:1.1;font-variant-numeric:tabular-nums}
-.clock small{font-size:13px;color:#a9a4b0}
-.cl-lbl{font-size:14px;color:#a9a4b0;margin:0 0 8px}
-.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
-.pills span{border:1px solid #4a4656;border-radius:99px;padding:6px 14px;font-size:14px}
-.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.photos>img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block}
-.photos>img:nth-child(2){transform:translateY(-22px)}
-.photos .tag{grid-column:1/-1;background:#fff;color:var(--ink);border-radius:14px;padding:12px 16px;font-weight:700;text-align:center;font-size:15px}
-.tag b{color:var(--rust)}
-h2{font-size:clamp(28px,4vw,40px);line-height:1.08;margin:0 0 8px;font-weight:800;text-wrap:balance}
-.sub{color:var(--mut);margin:0 0 26px}
-.combos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.cb{position:relative;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:22px 20px 20px;display:flex;flex-direction:column;cursor:pointer;text-align:left;color:inherit;transition:border-color .15s,transform .15s}
-.cb:hover{transform:translateY(-3px)}
-.cb:focus-visible{outline:3px solid var(--or);outline-offset:3px}
-.cb.on{border-color:var(--or);box-shadow:0 0 0 4px color-mix(in srgb,var(--or) 22%,transparent)}
-.cb .badge{position:absolute;top:-13px;left:18px;background:var(--or);color:#15141E;font-size:13px;font-weight:700;padding:3px 12px;border-radius:99px}
-.cb .nm{font-weight:700;font-size:17px}
-.cb .qty{font-size:46px;font-weight:800;line-height:1;margin:10px 0 2px}
-.cb .qty small{font-size:18px;font-weight:600;color:var(--mut)}
-.cb .unit{font-size:24px;font-weight:800;color:var(--rust);margin-top:10px;white-space:nowrap}
-.cb .unit small{font-size:14px;font-weight:600}
-.cb .tot{color:var(--mut);font-size:14px;white-space:nowrap}
-.cb .save{margin-top:12px;font-size:14px;font-weight:600;color:light-dark(#1d7a46,#6fd39a)}
-.cb .pick{margin-top:auto;padding-top:16px}
-.cb .pick span{display:block;text-align:center;border-radius:12px;padding:10px;font-weight:700;background:var(--ink);color:#fff}
-.cb.on .pick span{background:var(--or);color:#15141E}
-.details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px}
-.details figure{margin:0;background:var(--ink);border-radius:16px;overflow:hidden;color:#fff}
-.details img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-.details figcaption{padding:10px 14px;font-size:14px}
-.mues{color:var(--tx);text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin-top:34px}
-.mues summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px}
-.mues summary::-webkit-details-marker{display:none}
-.mues summary b{display:block;font-size:18px;font-weight:800;line-height:1.15}
-.mues summary small{color:var(--mut);font-size:14px}
-.mues summary i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--or);color:#15141E;font-style:normal;font-weight:700;font-size:24px;display:grid;place-items:center;transition:transform .2s}
-.mues[open] summary i{transform:rotate(45deg)}
-.mues summary:focus-visible{outline:3px solid var(--or);outline-offset:4px;border-radius:8px}
-.mbody{margin-top:12px}
-.mues h3{font-size:14px;margin:0}.mues h3 span{font-weight:500;color:var(--mut);font-size:13px}
-.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:5px;margin:8px 0 14px}
-.mg:last-child{margin-bottom:0}
-.mg figure{margin:0;background:#cdb497;border-radius:8px;overflow:hidden}
-.mg img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 30%;display:block}
-.mg figcaption{background:var(--cream);text-align:center;font-size:10px;line-height:1.2;font-weight:500;padding:4px 2px;min-height:2.6em;display:grid;place-items:center}
-
-.cblock{margin-top:38px}
-.chead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:12px}
-.chead h3{margin:0;font-size:clamp(20px,2.6vw,26px);font-weight:800}.chead h3 span{font-size:15px;font-weight:500;color:var(--mut)}
-.navs{display:flex;gap:8px;flex:none}
-.nav{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--tx);font-size:24px;cursor:pointer;line-height:1}
-.car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
-.car::-webkit-scrollbar{display:none}
-.car figure{margin:0;flex:0 0 min(72%,300px);scroll-snap-align:start;border-radius:16px;overflow:hidden;background:var(--ink);color:#fff}
-.car img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
-.car.wide figure{flex-basis:min(86%,380px)}.car.wide img{aspect-ratio:4/3}
-.car figcaption{padding:10px 14px;font-size:14px}
-.car:focus-visible{outline:3px solid var(--or);outline-offset:3px}
-.step input{width:56px;min-height:44px;border:0;border-radius:0;padding:0;text-align:center;background:transparent;font-weight:700;-moz-appearance:textfield}
-.step input::-webkit-outer-spin-button,.step input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-.prog{flex-wrap:wrap;gap:4px 12px}#pfalta{color:var(--rust)}
-.cb .qty{font-size:40px}
-.build{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,32px);max-width:820px;margin:0 auto}
-.prog{display:flex;justify-content:space-between;font-weight:600;font-size:15px;margin-bottom:8px}
-.bar{height:12px;background:var(--line);border-radius:99px;overflow:hidden}
-.bar i{display:block;height:100%;width:0;background:var(--or);transition:width .25s}
-.bar.ok i{background:light-dark(#1d7a46,#4cc483)}
-.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) minmax(0,.8fr) auto auto;gap:8px;align-items:center;margin-top:12px}
-select,input{width:100%;min-height:46px;border:1px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--cream);color:var(--tx);font-size:16px}
-select:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--or);outline-offset:2px}
-.step{display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.step button{width:40px;height:44px;border:0;background:transparent;color:var(--tx);font-size:20px;cursor:pointer}
-.step b{width:34px;text-align:center;font-variant-numeric:tabular-nums}
-.del{width:44px;height:44px;border:0;background:transparent;color:var(--mut);font-size:22px;cursor:pointer;border-radius:10px}
-.add{margin-top:14px;border:2px dashed var(--line);background:transparent;color:var(--tx);border-radius:12px;padding:12px;width:100%;font-weight:600;cursor:pointer;min-height:48px}
-.c-color{display:flex;align-items:center;gap:10px}
-.th{width:44px;height:66px;object-fit:cover;object-position:center 35%;border-radius:8px;flex:none;background:#c9b49a}
-.sw{display:inline-block;width:14px;height:14px;border-radius:50%;border:1px solid #0003;vertical-align:-2px;margin-right:6px}
-.f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
-label{font-size:14px;font-weight:600;display:block;margin-bottom:4px}
-.empty{color:var(--mut);text-align:center;padding:18px 0 4px}
-.sum{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:16px;align-items:flex-end;flex-wrap:wrap}
-.sum .t{font-size:clamp(28px,4vw,36px);font-weight:800;line-height:1;white-space:nowrap}
-.sum small{color:var(--mut);font-size:14px;display:block}
-.wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#1faa59;color:#fff;font-weight:700;text-decoration:none;border-radius:14px;padding:14px 22px;min-height:52px;font-size:17px}
-.wa[aria-disabled=true]{background:var(--line);color:var(--mut);pointer-events:none}
-.hint{font-size:14px;color:var(--mut);margin-top:10px;text-align:right}
-.close{background:var(--ink);color:#fff;text-align:center}
-.close p{color:#cfcad5;margin:6px 0 0}
-.close .q{font-size:clamp(22px,3vw,30px);font-weight:700;color:#fff;margin:0}
-.end{display:none;background:var(--rust);color:#fff;text-align:center;padding:12px;font-weight:600}
-@media(max-width:900px){.combos{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
-@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}.photos{order:-1}}
-@media(max-width:600px){.details{grid-template-columns:minmax(0,1fr)}.f2{grid-template-columns:minmax(0,1fr)}
-.row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:12px;border:1px solid var(--line);border-radius:14px}
-.row .c-color{grid-column:1/-1;order:-1}.row .del{justify-self:end}.sum{flex-direction:column;align-items:stretch}.wa{width:100%}.hint{text-align:center}}
-@media(max-width:420px){.combos{grid-template-columns:minmax(0,1fr)}}
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="preload" as="image" href="img/campana/remeras-perchas-perspectiva-800.webp" fetchpriority="high">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "MODALISA", "url": "https://modalisa.com.ar/", "logo": "https://modalisa.com.ar/img/marca/logo-modalisa-negro.png", "sameAs": ["https://www.instagram.com/modalisa.ok/"], "contactPoint": {"@type": "ContactPoint", "telephone": "+54 11 2849-2979", "contactType": "sales", "areaServed": "AR", "availableLanguage": "es"}, "address": {"@type": "PostalAddress", "addressLocality": "Buenos Aires", "addressCountry": "AR"}}</script>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','634291916007370');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=634291916007370&amp;ev=PageView&amp;noscript=1"></noscript>
 </head>
 <body>
-<div class="fire" id="fire" role="timer" aria-live="off"><svg class="flame" viewBox="0 0 24 32" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffd23f"/><stop offset=".55" stop-color="#ff7a00"/><stop offset="1" stop-color="#e01e00"/></linearGradient></defs><path fill="url(#fg)" d="M12 1c1 6 8 9 8 18a8 8 0 0 1-16 0c0-4 2-7 4-9 0 3 1 5 3 6-1-5 0-10 1-15z"/><path fill="#fff3b0" d="M12 15c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3-1-3-1-5 0-7z"/></svg><span class="fl"><span class="long">La promo termina en</span><span class="short">Termina en</span></span><div class="fc"><b id="cd">0</b><i>d</i><b id="ch">00</b><i>h</i><b id="cm">00</b><i>m</i><b id="cs">00</b><i>s</i></div><svg class="flame" viewBox="0 0 24 32" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffd23f"/><stop offset=".55" stop-color="#ff7a00"/><stop offset="1" stop-color="#e01e00"/></linearGradient></defs><path fill="url(#fg)" d="M12 1c1 6 8 9 8 18a8 8 0 0 1-16 0c0-4 2-7 4-9 0 3 1 5 3 6-1-5 0-10 1-15z"/><path fill="#fff3b0" d="M12 15c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3-1-3-1-5 0-7z"/></svg></div>
-<div class="top">MODALISA</div>
-<div class="strip" aria-hidden="true"><div id="mq"></div></div>
-<div class="end" id="end">La promo de diciembre terminó. Escribinos igual y te pasamos los precios vigentes.</div>
-
-<section class="hero band">
- <div class="wrap hgrid">
-  <div>
-   <span class="kick">Promo Emprendedor · Solo diciembre</span>
-   <h1>Combos <em>MODALISA</em> a precio fábrica</h1>
-   <p class="mix">Combiná tu pedido como quieras</p>
-   <p class="lead">Remeras de algodón 24/1 premium extra suaves, listas para estampar. Elegí tu combo, armalo con tus colores y talles, y reservalo antes de que cierre el mes.</p>
-   <div class="pills"><span>Envíos a todo el país</span><span>Tu pedido en 24 hs</span><span>Unisex S al XXL · Mujer S al XL</span></div>
-  </div>
-  <div class="photos">
-   <img src="img/rack.jpg" alt="Perchero con remeras MODALISA de todos los colores"><img src="img/colores.jpg" alt="Remeras MODALISA de colores apiladas">
-  <details class="mues" style="grid-column:1/-1;margin-top:0" id="muestra">
-   <summary><span><b>Colores disponibles</b><small>Tocá para ver los 14 colores unisex y 4 de mujer</small></span><i aria-hidden="true">+</i></summary>
-   <div class="mbody">
-   <h3>Remeras unisex <span>· S al XXL</span></h3>
-   <div class="mg" id="mgU"></div>
-   <h3>Remeras de mujer <span>· S al XL</span></h3>
-   <div class="mg" id="mgM"></div>
-   </div>
-  </details>
-  </div>
- </div>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<script>window.ML_OLD_LINKS={"card-unisex_mc": "remera-rio-unisex", "card-mujer_mc": "remera-simon-mujer", "card-tiras": "remera-venecia-unisex", "card-nino": "remera-renata-nino", "card-over": "remera-morelia-oversize", "card-over-acid": "remera-morelia-acidwash", "card-bcr": "buzo-aurora-unisex", "card-bch": "buzo-felipe-unisex", "card-conjunto": "conjunto-chaleco-bermuda", "card-sudadera": "sudadera-sin-mangas", "card-sudadera-acid": "sudadera-acid-wash", "spun-01": "spun-manga-corta-unisex", "spun-02": "spun-manga-larga-unisex", "spun-03": "spun-manga-corta-mujer", "spun-04": "spun-manga-larga-mujer", "spun-05": "spun-ringer-unisex", "spun-06": "spun-raglan-unisex", "spun-07": "spun-manga-corta-nino", "spun-08": "spun-manga-larga-nena", "spun-09": "spun-manga-larga-nene"};</script>
+<!-- Barra promocional preparada (desactivada hasta confirmar condiciones): ¿PRIMERA COMPRA? CONSULTÁ NUESTRA PROMOCIÓN MAYORISTA EXCLUSIVA. --><header class="hdr">
+<div class="wrap hdr-in">
+<a class="logo" href="./" aria-label="MODALISA, ir al inicio"><img src="img/marca/logo-modalisa-negro.png" alt="MODALISA" width="871" height="118"></a>
+<nav class="nav" aria-label="Principal"><a href="#catalogo">Productos</a><a href="#dtf" data-filter="algodon">Algodón</a><a href="#spun" data-filter="sublimacion">Sublimación</a><a href="#mayoristas">Mayoristas</a><a href="#nosotros">Nosotros</a><a href="guia.html" data-loc="menu">Guía gratis</a><a href="#contacto">Contacto</a></nav>
+<div class="hdr-cta">
+<a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Quisiera%20conocer%20sus%20productos%20y%20precios%20mayoristas." data-loc="header"><span class="btn-wa-txt">Consultar por mayor</span><span class="btn-sm-wa" aria-hidden="true">Por mayor</span></a>
+<button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+<nav class="mnav" id="mnav" data-open="false" aria-label="Menú móvil"><a href="#catalogo">Productos</a><a href="#dtf" data-filter="algodon">Algodón</a><a href="#spun" data-filter="sublimacion">Sublimación</a><a href="#mayoristas">Mayoristas</a><a href="#nosotros">Nosotros</a><a href="guia.html" data-loc="menu">Guía gratis</a><a href="#contacto">Contacto</a></nav>
+</header>
+<main id="contenido">
+<section class="hero">
+<div class="wrap hero-in">
+<div class="hero-text">
+<p class="eyebrow"><span class="d-only">MODALISA — </span>Fábrica textil mayorista</p>
+<h1>Fabricamos las prendas.<br>Vos creás tu marca.</h1>
+<p class="lead lead-d">Remeras y buzos lisos sin etiqueta. Calidad premium y precios mayoristas directo de fábrica.</p>
+<p class="lead-m">Remeras y buzos lisos sin etiqueta. Calidad premium y precios mayoristas directo de fábrica.</p>
+<div class="ctas"><a class="btn btn-dark" href="#catalogo">Ver catálogo y precios</a><a class="btn btn-line d-only" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Quisiera%20conocer%20sus%20productos%20y%20precios%20mayoristas." data-loc="hero">Hablar con un asesor</a></div>
+<a class="wa-m" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Quisiera%20conocer%20sus%20productos%20y%20precios%20mayoristas." data-loc="hero_mobile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>Consultar por WhatsApp</a>
+<ul class="checks d-only"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Fabricantes directos</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Prendas sin etiqueta de marca</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Precios por volumen</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Envíos a todo el país</li></ul>
+</div>
+<div class="hero-media"><img class="" src="img/campana/remeras-perchas-perspectiva-800.webp" srcset="img/campana/remeras-perchas-perspectiva-800.webp 800w, img/campana/remeras-perchas-perspectiva-1400.webp 1400w" sizes="(max-width:860px) 100vw, 45vw" alt="Remeras lisas MODALISA de colores colgadas en perchas" width="800" height="1067" fetchpriority="high"><span class="tag">Remera Río · 15 colores</span></div>
+</div>
 </section>
 
-<section class="band" id="combos">
- <div class="wrap">
-  <h2>Elegí tu combo</h2>
-  <p class="sub">Pedí la cantidad que quieras, desde 12 remeras: el precio por unidad depende del total que lleves (17 remeras van a precio de combo 12, 38 a precio de combo 20). Podés surtir colores, talles y modelos.</p>
-  <div class="combos" id="cgrid"></div>
-  <div class="cblock"><div class="chead"><h3>Remeras unisex <span>· S al XXL</span></h3><div class="navs"><button type="button" class="nav prev" aria-label="Anterior">‹</button><button type="button" class="nav next" aria-label="Siguiente">›</button></div></div>
-   <div class="car " tabindex="0"><figure><img src="img/unisex-1.jpg" alt="Remera unisex MODALISA puesta" loading="lazy"></figure><figure><img src="img/unisex-2.jpg" alt="Remera unisex MODALISA puesta" loading="lazy"></figure><figure><img src="img/unisex-3.jpg" alt="Remera unisex MODALISA puesta" loading="lazy"></figure><figure><img src="img/unisex-4.jpg" alt="Remera unisex MODALISA puesta" loading="lazy"></figure><figure><img src="img/unisex-5.jpg" alt="Remera unisex MODALISA puesta" loading="lazy"></figure></div></div>
-  <div class="cblock"><div class="chead"><h3>Remeras de mujer <span>· S al XL</span></h3><div class="navs"><button type="button" class="nav prev" aria-label="Anterior">‹</button><button type="button" class="nav next" aria-label="Siguiente">›</button></div></div>
-   <div class="car " tabindex="0"><figure><img src="img/mujer-1.jpg" alt="Remera de mujer MODALISA puesta" loading="lazy"></figure><figure><img src="img/mujer-2.jpg" alt="Remera de mujer MODALISA puesta" loading="lazy"></figure><figure><img src="img/mujer-3.jpg" alt="Remera de mujer MODALISA puesta" loading="lazy"></figure></div></div>
-  <div class="cblock"><div class="chead"><h3>Calidad en cada detalle <span></span></h3><div class="navs"><button type="button" class="nav prev" aria-label="Anterior">‹</button><button type="button" class="nav next" aria-label="Siguiente">›</button></div></div>
-   <div class="car wide" tabindex="0"><figure><img src="img/rib.jpg" alt="Cuello en rib y tapacostura" loading="lazy"><figcaption>Tapa costura de hombro a hombro con cuello en rib</figcaption></figure><figure><img src="img/hombros.jpg" alt="Hombros y cuellos" loading="lazy"><figcaption>Terminaciones prolijas en cada cuello</figcaption></figure><figure><img src="img/cuellos.jpg" alt="Tirillera a la vista" loading="lazy"><figcaption>Tirillera a la vista, terminación premium</figcaption></figure></div></div>
- </div>
+<section class="benef" aria-label="Beneficios">
+<div class="wrap benef-in">
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6l6 4v11z"/></svg><b>FABRICACIÓN PROPIA</b><span>Comprá directamente al fabricante.</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 3l-5 4 3 3v11h12V10l3-3-5-4c0 2-2 3-4 3S8 5 8 3z"/></svg><b>PRENDAS SIN ETIQUETA</b><span>Personalizalas con la identidad de tu marca.</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20V14M10 20V9M16 20V4M22 20H2"/></svg><b>PRECIOS POR VOLUMEN</b><span>Accedé a mejores precios según la cantidad.</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg><b>ATENCIÓN PERSONALIZADA</b><span>Te asesoramos para elegir las prendas de tu negocio.</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 7h12v10H2zM14 10h4l4 4v3h-8z"/></svg><b>ENVÍOS A TODO EL PAÍS</b><span>Por transporte, a cargo del comprador.</span></div>
+</div>
 </section>
 
-<section class="band" id="armar" style="padding-top:0">
- <div class="wrap">
-  <h2 style="text-align:center">Armá tu pedido</h2>
-  <p class="sub" style="text-align:center" id="bsub">Sumá colores, talles y cantidades.</p>
-  <div class="build">
-   <div class="prog"><span id="plbl">0 de 0 remeras</span><span id="pfalta"></span></div>
-   <div class="bar" id="bar"><i id="bari"></i></div>
-   <div id="rows"></div>
-   <p class="empty" id="empty">Elegí un combo arriba o tocá "Agregar color y talle".</p>
-   <button class="add" id="add" type="button">+ Agregar color y talle</button>
-   <div class="f2">
-    <div><label for="nom">Tu nombre</label><input id="nom" autocomplete="name" placeholder="Ej: Sofía"></div>
-    <div><label for="loc">Localidad</label><input id="loc" autocomplete="address-level2" placeholder="Ej: Rosario, Santa Fe"></div>
-    <div><label for="tec">¿Con qué vas a estampar?</label><select id="tec"><option>DTF</option><option>Serigrafía</option><option>Vinilo</option><option>Bordado</option><option>Todavía no sé</option></select></div>
-    <div><label for="ent">Entrega</label><select id="ent"><option>Envío a mi localidad</option><option>Retiro en Lomas del Mirador</option></select></div>
-   </div>
-   <div class="sum">
-    <div><small id="sdet">Sin combo elegido</small><span class="t" id="stot">$0</span></div>
-    <div><a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">Reservar por WhatsApp</a></div>
-   </div>
-   <p class="hint" id="hint">Completá las remeras de tu combo para reservar.</p>
-  </div>
- </div>
+<section class="sec" id="catalogo" aria-labelledby="cat-t">
+<span id="dtf"></span><span id="spun"></span>
+<div class="wrap">
+<div class="sec-head"><div><h2 class="h2" id="cat-t">Encontrá las prendas<br>para tu negocio.</h2><p class="lead" style="margin:12px 0 0">Explorá nuestras líneas de fabricación y conocé los precios mayoristas.</p></div>
+<p class="small" style="max-width:300px">20 productos · Precios por unidad según la cantidad total de tu pedido.</p></div>
+<div class="chips" role="group" aria-label="Filtrar por categoría"><button class="chip" data-cat="todos" aria-pressed="true">Todos</button><button class="chip" data-cat="remeras" aria-pressed="false">Remeras</button><button class="chip" data-cat="algodon" aria-pressed="false">Algodón · DTF</button><button class="chip" data-cat="sublimacion" aria-pressed="false">Sublimación</button><button class="chip" data-cat="oversize" aria-pressed="false">Oversize</button><button class="chip" data-cat="buzos" aria-pressed="false">Buzos</button><button class="chip" data-cat="ninos" aria-pressed="false">Niños</button><button class="chip" data-cat="conjuntos" aria-pressed="false">Conjuntos</button><button class="chip" data-cat="sudaderas" aria-pressed="false">Sudaderas</button></div>
+<div class="grid" id="grid">
+<article class="card" data-cats="algodon remeras">
+<a class="card-media" href="productos/remera-rio-unisex.html" data-select-item="Remera Río Unisex"><img src="img/productos/remera-rio-unisex/01.webp" alt="Remera Río Unisex MODALISA, foto con modelo" width="900" height="1350" loading="lazy" decoding="async"><span class="badge">ALGODÓN</span></a>
+<h3><a href="productos/remera-rio-unisex.html" data-select-item="Remera Río Unisex">Remera Río Unisex</a></h3>
+<button type="button" class="copy-link" data-copy="productos/remera-rio-unisex.html" aria-label="Copiar link de Remera Río Unisex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">Algodón PREMIUM 24/1 · Talles S–XXL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$9.146</b></div><div><span>25–49 u.</span><b>$8.819</b></div><div><span>50–199 u.</span><b>$8.585</b></div><div class="best"><span>200+ u.</span><b>$8.330</b></div><p class="best-note">Mejor precio: <b>$8.330</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/remera-rio-unisex.html" data-select-item="Remera Río Unisex">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Remera%20R%C3%ADo%20Unisex%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Remera Río Unisex" aria-label="Consultar Remera Río Unisex por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="algodon remeras">
+<a class="card-media" href="productos/remera-simon-mujer.html" data-select-item="Remera Simón Mujer"><img src="img/productos/remera-simon-mujer/01.webp" alt="Remera Simón Mujer MODALISA, foto con modelo" width="900" height="1350" loading="lazy" decoding="async"><span class="badge">ALGODÓN</span></a>
+<h3><a href="productos/remera-simon-mujer.html" data-select-item="Remera Simón Mujer">Remera Simón Mujer</a></h3>
+<button type="button" class="copy-link" data-copy="productos/remera-simon-mujer.html" aria-label="Copiar link de Remera Simón Mujer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">Algodón PREMIUM 24/1 · Talles S–M–L–XL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$9.146</b></div><div><span>25–49 u.</span><b>$8.819</b></div><div><span>50–199 u.</span><b>$8.585</b></div><div class="best"><span>200+ u.</span><b>$8.330</b></div><p class="best-note">Mejor precio: <b>$8.330</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/remera-simon-mujer.html" data-select-item="Remera Simón Mujer">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Remera%20Sim%C3%B3n%20Mujer%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Remera Simón Mujer" aria-label="Consultar Remera Simón Mujer por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="algodon remeras">
+<a class="card-media" href="productos/remera-venecia-unisex.html" data-select-item="Remera Venecia Unisex"><img src="img/productos/remera-venecia-unisex/01.webp" alt="Remera Venecia Unisex MODALISA, foto con modelo" width="900" height="1350" loading="lazy" decoding="async"><span class="badge">ALGODÓN</span></a>
+<h3><a href="productos/remera-venecia-unisex.html" data-select-item="Remera Venecia Unisex">Remera Venecia Unisex</a></h3>
+<button type="button" class="copy-link" data-copy="productos/remera-venecia-unisex.html" aria-label="Copiar link de Remera Venecia Unisex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">Algodón PREMIUM 24/1 · Talles S–XXL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$10.722</b></div><div><span>25–49 u.</span><b>$10.415</b></div><div><span>50–199 u.</span><b>$10.301</b></div><div class="best"><span>200+ u.</span><b>$10.020</b></div><p class="best-note">Mejor precio: <b>$10.020</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/remera-venecia-unisex.html" data-select-item="Remera Venecia Unisex">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Remera%20Venecia%20Unisex%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Remera Venecia Unisex" aria-label="Consultar Remera Venecia Unisex por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="algodon remeras ninos">
+<a class="card-media" href="productos/remera-renata-nino.html" data-select-item="Remera Renata Niño/a"><img src="img/productos/remera-renata-nino/01.webp" alt="Remera Renata Niño/a MODALISA, foto con modelo" width="900" height="1350" loading="lazy" decoding="async"><span class="badge">ALGODÓN</span></a>
+<h3><a href="productos/remera-renata-nino.html" data-select-item="Remera Renata Niño/a">Remera Renata Niño/a</a></h3>
+<button type="button" class="copy-link" data-copy="productos/remera-renata-nino.html" aria-label="Copiar link de Remera Renata Niño/a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">Algodón PREMIUM 24/1 · Talles 2–16</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$6.822</b></div><div><span>25–49 u.</span><b>$6.364</b></div><div><span>50–199 u.</span><b>$6.271</b></div><div class="best"><span>200+ u.</span><b>$6.063</b></div><p class="best-note">Mejor precio: <b>$6.063</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/remera-renata-nino.html" data-select-item="Remera Renata Niño/a">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Remera%20Renata%20Ni%C3%B1o/a%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Remera Renata Niño/a" aria-label="Consultar Remera Renata Niño/a por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="algodon remeras oversize">
+<a class="card-media" href="productos/remera-morelia-oversize.html" data-select-item="Remera Morelia Unisex"><img src="img/productos/remera-morelia-oversize/01.webp" alt="Remera Morelia Unisex MODALISA, foto con modelo" width="900" height="1350" loading="lazy" decoding="async"><span class="badge">ALGODÓN</span></a>
+<h3><a href="productos/remera-morelia-oversize.html" data-select-item="Remera Morelia Unisex">Remera Morelia Unisex</a></h3>
+<button type="button" class="copy-link" data-copy="productos/remera-morelia-oversize.html" aria-label="Copiar link de Remera Morelia Unisex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">Algodón PREMIUM 24/1 · Talles S–XXL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$9.796</b></div><div><span>25–49 u.</span><b>$9.354</b></div><div><span>50–199 u.</span><b>$9.141</b></div><div class="best"><span>200+ u.</span><b>$8.881</b></div><p class="best-note">Mejor precio: <b>$8.881</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/remera-morelia-oversize.html" data-select-item="Remera Morelia Unisex">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Remera%20Morelia%20Unisex%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Remera Morelia Unisex" aria-label="Consultar Remera Morelia Unisex por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="algodon remeras oversize">
+<a class="card-media" href="productos/remera-morelia-acidwash.html" data-select-item="Remera Morelia AcidWash Unisex"><img src="img/productos/remera-morelia-acidwash/01.webp" alt="Remera Morelia AcidWash Unisex MODALISA, foto con modelo" width="900" height="1352" loading="lazy" decoding="async"><span class="badge">ALGODÓN</span></a>
+<h3><a href="productos/remera-morelia-acidwash.html" data-select-item="Remera Morelia AcidWash Unisex">Remera Morelia AcidWash Unisex</a></h3>
+<button type="button" class="copy-link" data-copy="productos/remera-morelia-acidwash.html" aria-label="Copiar link de Remera Morelia AcidWash Unisex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">Algodón PREMIUM 24/1 · Acid Wash · Talles S–XXL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$13.104</b></div><div><span>25–49 u.</span><b>$12.662</b></div><div><span>50–199 u.</span><b>$12.448</b></div><div class="best"><span>200+ u.</span><b>$11.575</b></div><p class="best-note">Mejor precio: <b>$11.575</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/remera-morelia-acidwash.html" data-select-item="Remera Morelia AcidWash Unisex">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Remera%20Morelia%20AcidWash%20Unisex%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Remera Morelia AcidWash Unisex" aria-label="Consultar Remera Morelia AcidWash Unisex por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="algodon buzos">
+<a class="card-media" href="productos/buzo-aurora-unisex.html" data-select-item="Buzo Aurora Unisex"><img src="img/productos/buzo-aurora-unisex/01.webp" alt="Buzo Aurora Unisex MODALISA, foto con modelo" width="900" height="1350" loading="lazy" decoding="async"><span class="badge">ALGODÓN</span></a>
+<h3><a href="productos/buzo-aurora-unisex.html" data-select-item="Buzo Aurora Unisex">Buzo Aurora Unisex</a></h3>
+<button type="button" class="copy-link" data-copy="productos/buzo-aurora-unisex.html" aria-label="Copiar link de Buzo Aurora Unisex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">Friza Peinada Invisible · Talles S–XXL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$25.131</b></div><div><span>25–49 u.</span><b>$24.195</b></div><div><span>50–199 u.</span><b>$23.478</b></div><div class="best"><span>200+ u.</span><b>$22.599</b></div><p class="best-note">Mejor precio: <b>$22.599</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/buzo-aurora-unisex.html" data-select-item="Buzo Aurora Unisex">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Buzo%20Aurora%20Unisex%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Buzo Aurora Unisex" aria-label="Consultar Buzo Aurora Unisex por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="algodon buzos">
+<a class="card-media" href="productos/buzo-felipe-unisex.html" data-select-item="Buzo Felipe Unisex"><img src="img/productos/buzo-felipe-unisex/01.webp" alt="Buzo Felipe Unisex MODALISA, foto con modelo" width="380" height="570" loading="lazy" decoding="async"><span class="badge">ALGODÓN</span></a>
+<h3><a href="productos/buzo-felipe-unisex.html" data-select-item="Buzo Felipe Unisex">Buzo Felipe Unisex</a></h3>
+<button type="button" class="copy-link" data-copy="productos/buzo-felipe-unisex.html" aria-label="Copiar link de Buzo Felipe Unisex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">Friza Peinada Invisible · Talles S–XXL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$26.504</b></div><div><span>25–49 u.</span><b>$25.750</b></div><div><span>50–199 u.</span><b>$24.648</b></div><div class="best"><span>200+ u.</span><b>$24.076</b></div><p class="best-note">Mejor precio: <b>$24.076</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/buzo-felipe-unisex.html" data-select-item="Buzo Felipe Unisex">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Buzo%20Felipe%20Unisex%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Buzo Felipe Unisex" aria-label="Consultar Buzo Felipe Unisex por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="algodon conjuntos">
+<a class="card-media" href="productos/conjunto-chaleco-bermuda.html" data-select-item="Conjunto Chaleco + Bermuda"><img src="img/productos/conjunto-chaleco-bermuda/01.webp" alt="Conjunto Chaleco + Bermuda MODALISA, foto con modelo" width="900" height="1125" loading="lazy" decoding="async"><span class="badge">ALGODÓN</span><span class="badge badge-n">NOVEDAD</span></a>
+<h3><a href="productos/conjunto-chaleco-bermuda.html" data-select-item="Conjunto Chaleco + Bermuda">Conjunto Chaleco + Bermuda</a></h3>
+<button type="button" class="copy-link" data-copy="productos/conjunto-chaleco-bermuda.html" aria-label="Copiar link de Conjunto Chaleco + Bermuda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">Algodón premium 24/1 rústico peinado · Talles S–XXL</p>
+<div class="tiers"><p>Precio por conjunto</p><div><span>5–9 conj.</span><b>$39.900</b></div><div><span>10–24 conj.</span><b>$36.900</b></div><div><span>25–49 conj.</span><b>$34.900</b></div><div class="best"><span>50+ conj.</span><b>$29.990</b></div><p class="best-note">Mejor precio: <b>$29.990</b> desde 50 conjuntos</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/conjunto-chaleco-bermuda.html" data-select-item="Conjunto Chaleco + Bermuda">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Conjunto%20Chaleco%20%2B%20Bermuda%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Conjunto Chaleco + Bermuda" aria-label="Consultar Conjunto Chaleco + Bermuda por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="algodon sudaderas">
+<a class="card-media" href="productos/sudadera-sin-mangas.html" data-select-item="Sudadera Sin mangas"><img src="img/productos/sudadera-sin-mangas/01.webp" alt="Sudadera Sin mangas MODALISA, foto con modelo" width="768" height="1376" loading="lazy" decoding="async"><span class="badge">ALGODÓN</span></a>
+<h3><a href="productos/sudadera-sin-mangas.html" data-select-item="Sudadera Sin mangas">Sudadera Sin mangas</a></h3>
+<button type="button" class="copy-link" data-copy="productos/sudadera-sin-mangas.html" aria-label="Copiar link de Sudadera Sin mangas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">Algodón 24/1 Premium · Talles S–XXL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$8.902</b></div><div><span>25–49 u.</span><b>$8.678</b></div><div><span>50–199 u.</span><b>$8.444</b></div><div class="best"><span>200+ u.</span><b>$7.982</b></div><p class="best-note">Mejor precio: <b>$7.982</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/sudadera-sin-mangas.html" data-select-item="Sudadera Sin mangas">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Sudadera%20Sin%20mangas%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Sudadera Sin mangas" aria-label="Consultar Sudadera Sin mangas por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="algodon sudaderas">
+<a class="card-media" href="productos/sudadera-acid-wash.html" data-select-item="Sudadera Acid Wash Sin mangas"><img src="img/productos/sudadera-acid-wash/01.webp" alt="Sudadera Acid Wash Sin mangas MODALISA, foto con modelo" width="768" height="1376" loading="lazy" decoding="async"><span class="badge">ALGODÓN</span></a>
+<h3><a href="productos/sudadera-acid-wash.html" data-select-item="Sudadera Acid Wash Sin mangas">Sudadera Acid Wash Sin mangas</a></h3>
+<button type="button" class="copy-link" data-copy="productos/sudadera-acid-wash.html" aria-label="Copiar link de Sudadera Acid Wash Sin mangas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">Algodón 24/1 Premium · Acid Wash · Talles S–XXL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$13.114</b></div><div><span>25–49 u.</span><b>$12.563</b></div><div><span>50–199 u.</span><b>$12.012</b></div><div class="best"><span>200+ u.</span><b>$10.909</b></div><p class="best-note">Mejor precio: <b>$10.909</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/sudadera-acid-wash.html" data-select-item="Sudadera Acid Wash Sin mangas">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Sudadera%20Acid%20Wash%20Sin%20mangas%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Sudadera Acid Wash Sin mangas" aria-label="Consultar Sudadera Acid Wash Sin mangas por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="sublimacion remeras">
+<a class="card-media" href="productos/spun-manga-corta-unisex.html" data-select-item="Manga corta Unisex SPUN"><img src="img/productos/spun-manga-corta-unisex/01.webp" alt="Manga corta Unisex SPUN MODALISA, foto con modelo" width="650" height="975" loading="lazy" decoding="async"><span class="badge">SUBLIMACIÓN</span></a>
+<h3><a href="productos/spun-manga-corta-unisex.html" data-select-item="Manga corta Unisex SPUN">Manga corta Unisex SPUN</a></h3>
+<button type="button" class="copy-link" data-copy="productos/spun-manga-corta-unisex.html" aria-label="Copiar link de Manga corta Unisex SPUN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">SPUN 100% poliéster · Talles S–XXL · XXXL · XXXXL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$5.959</b></div><div><span>25–49 u.</span><b>$5.683</b></div><div><span>50–199 u.</span><b>$5.397</b></div><div class="best"><span>200+ u.</span><b>$5.236</b></div><p class="best-note">Mejor precio: <b>$5.236</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/spun-manga-corta-unisex.html" data-select-item="Manga corta Unisex SPUN">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Manga%20corta%20Unisex%20SPUN%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Manga corta Unisex SPUN" aria-label="Consultar Manga corta Unisex SPUN por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="sublimacion remeras">
+<a class="card-media" href="productos/spun-manga-larga-unisex.html" data-select-item="Manga larga Unisex SPUN"><img src="img/productos/spun-manga-larga-unisex/01.webp" alt="Manga larga Unisex SPUN MODALISA, foto con modelo" width="650" height="975" loading="lazy" decoding="async"><span class="badge">SUBLIMACIÓN</span></a>
+<h3><a href="productos/spun-manga-larga-unisex.html" data-select-item="Manga larga Unisex SPUN">Manga larga Unisex SPUN</a></h3>
+<button type="button" class="copy-link" data-copy="productos/spun-manga-larga-unisex.html" aria-label="Copiar link de Manga larga Unisex SPUN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">SPUN 100% poliéster · Talles S–XXL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$6.500</b></div><div><span>25–49 u.</span><b>$6.224</b></div><div><span>50–199 u.</span><b>$5.896</b></div><div class="best"><span>200+ u.</span><b>$5.662</b></div><p class="best-note">Mejor precio: <b>$5.662</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/spun-manga-larga-unisex.html" data-select-item="Manga larga Unisex SPUN">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Manga%20larga%20Unisex%20SPUN%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Manga larga Unisex SPUN" aria-label="Consultar Manga larga Unisex SPUN por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="sublimacion remeras">
+<a class="card-media" href="productos/spun-manga-corta-mujer.html" data-select-item="Manga corta Mujer SPUN"><img src="img/productos/spun-manga-corta-mujer/01.webp" alt="Manga corta Mujer SPUN MODALISA, foto con modelo" width="650" height="975" loading="lazy" decoding="async"><span class="badge">SUBLIMACIÓN</span></a>
+<h3><a href="productos/spun-manga-corta-mujer.html" data-select-item="Manga corta Mujer SPUN">Manga corta Mujer SPUN</a></h3>
+<button type="button" class="copy-link" data-copy="productos/spun-manga-corta-mujer.html" aria-label="Copiar link de Manga corta Mujer SPUN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">SPUN 100% poliéster · Talles S–XL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$5.959</b></div><div><span>25–49 u.</span><b>$5.683</b></div><div><span>50–199 u.</span><b>$5.397</b></div><div class="best"><span>200+ u.</span><b>$5.236</b></div><p class="best-note">Mejor precio: <b>$5.236</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/spun-manga-corta-mujer.html" data-select-item="Manga corta Mujer SPUN">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Manga%20corta%20Mujer%20SPUN%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Manga corta Mujer SPUN" aria-label="Consultar Manga corta Mujer SPUN por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="sublimacion remeras">
+<a class="card-media" href="productos/spun-manga-larga-mujer.html" data-select-item="Manga larga Mujer SPUN"><img src="img/productos/spun-manga-larga-mujer/01.webp" alt="Manga larga Mujer SPUN MODALISA, foto con modelo" width="650" height="975" loading="lazy" decoding="async"><span class="badge">SUBLIMACIÓN</span></a>
+<h3><a href="productos/spun-manga-larga-mujer.html" data-select-item="Manga larga Mujer SPUN">Manga larga Mujer SPUN</a></h3>
+<button type="button" class="copy-link" data-copy="productos/spun-manga-larga-mujer.html" aria-label="Copiar link de Manga larga Mujer SPUN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">SPUN 100% poliéster · Talles S–XL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$6.500</b></div><div><span>25–49 u.</span><b>$6.224</b></div><div><span>50–199 u.</span><b>$5.896</b></div><div class="best"><span>200+ u.</span><b>$5.662</b></div><p class="best-note">Mejor precio: <b>$5.662</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/spun-manga-larga-mujer.html" data-select-item="Manga larga Mujer SPUN">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Manga%20larga%20Mujer%20SPUN%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Manga larga Mujer SPUN" aria-label="Consultar Manga larga Mujer SPUN por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="sublimacion remeras">
+<a class="card-media" href="productos/spun-ringer-unisex.html" data-select-item="Ringer Unisex SPUN"><img src="img/productos/spun-ringer-unisex/01.webp" alt="Ringer Unisex SPUN MODALISA, foto con modelo" width="650" height="812" loading="lazy" decoding="async"><span class="badge">SUBLIMACIÓN</span></a>
+<h3><a href="productos/spun-ringer-unisex.html" data-select-item="Ringer Unisex SPUN">Ringer Unisex SPUN</a></h3>
+<button type="button" class="copy-link" data-copy="productos/spun-ringer-unisex.html" aria-label="Copiar link de Ringer Unisex SPUN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">SPUN 100% poliéster · Talles S–XXL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$6.094</b></div><div><span>25–49 u.</span><b>$5.907</b></div><div><span>50–199 u.</span><b>$5.673</b></div><div class="best"><span>200+ u.</span><b>$5.397</b></div><p class="best-note">Mejor precio: <b>$5.397</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/spun-ringer-unisex.html" data-select-item="Ringer Unisex SPUN">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Ringer%20Unisex%20SPUN%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Ringer Unisex SPUN" aria-label="Consultar Ringer Unisex SPUN por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="sublimacion remeras">
+<a class="card-media" href="productos/spun-raglan-unisex.html" data-select-item="Raglán Unisex SPUN"><img src="img/productos/spun-raglan-unisex/01.webp" alt="Raglán Unisex SPUN MODALISA, foto con modelo" width="650" height="975" loading="lazy" decoding="async"><span class="badge">SUBLIMACIÓN</span></a>
+<h3><a href="productos/spun-raglan-unisex.html" data-select-item="Raglán Unisex SPUN">Raglán Unisex SPUN</a></h3>
+<button type="button" class="copy-link" data-copy="productos/spun-raglan-unisex.html" aria-label="Copiar link de Raglán Unisex SPUN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">SPUN 100% poliéster · Talles S–XXL</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$6.666</b></div><div><span>25–49 u.</span><b>$6.489</b></div><div><span>50–199 u.</span><b>$6.302</b></div><div class="best"><span>200+ u.</span><b>$5.985</b></div><p class="best-note">Mejor precio: <b>$5.985</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/spun-raglan-unisex.html" data-select-item="Raglán Unisex SPUN">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Ragl%C3%A1n%20Unisex%20SPUN%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Raglán Unisex SPUN" aria-label="Consultar Raglán Unisex SPUN por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="sublimacion remeras ninos">
+<a class="card-media" href="productos/spun-manga-corta-nino.html" data-select-item="Manga corta Niño SPUN"><img src="img/productos/spun-manga-corta-nino/01.webp" alt="Manga corta Niño SPUN MODALISA, foto con modelo" width="650" height="975" loading="lazy" decoding="async"><span class="badge">SUBLIMACIÓN</span></a>
+<h3><a href="productos/spun-manga-corta-nino.html" data-select-item="Manga corta Niño SPUN">Manga corta Niño SPUN</a></h3>
+<button type="button" class="copy-link" data-copy="productos/spun-manga-corta-nino.html" aria-label="Copiar link de Manga corta Niño SPUN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">SPUN 100% poliéster · Talles 2–16</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$5.080</b></div><div><span>25–49 u.</span><b>$4.903</b></div><div><span>50–199 u.</span><b>$4.726</b></div><div class="best"><span>200+ u.</span><b>$4.607</b></div><p class="best-note">Mejor precio: <b>$4.607</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/spun-manga-corta-nino.html" data-select-item="Manga corta Niño SPUN">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Manga%20corta%20Ni%C3%B1o%20SPUN%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Manga corta Niño SPUN" aria-label="Consultar Manga corta Niño SPUN por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="sublimacion remeras ninos">
+<a class="card-media" href="productos/spun-manga-larga-nena.html" data-select-item="Manga larga Nena SPUN"><img src="img/productos/spun-manga-larga-nena/01.webp" alt="Manga larga Nena SPUN MODALISA, foto con modelo" width="650" height="975" loading="lazy" decoding="async"><span class="badge">SUBLIMACIÓN</span></a>
+<h3><a href="productos/spun-manga-larga-nena.html" data-select-item="Manga larga Nena SPUN">Manga larga Nena SPUN</a></h3>
+<button type="button" class="copy-link" data-copy="productos/spun-manga-larga-nena.html" aria-label="Copiar link de Manga larga Nena SPUN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">SPUN 100% poliéster · Talles 2–16</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$5.345</b></div><div><span>25–49 u.</span><b>$5.122</b></div><div><span>50–199 u.</span><b>$5.012</b></div><div class="best"><span>200+ u.</span><b>$4.737</b></div><p class="best-note">Mejor precio: <b>$4.737</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/spun-manga-larga-nena.html" data-select-item="Manga larga Nena SPUN">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Manga%20larga%20Nena%20SPUN%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Manga larga Nena SPUN" aria-label="Consultar Manga larga Nena SPUN por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+<article class="card" data-cats="sublimacion remeras ninos">
+<a class="card-media" href="productos/spun-manga-larga-nene.html" data-select-item="Manga larga Nene SPUN"><img src="img/productos/spun-manga-larga-nene/01.webp" alt="Manga larga Nene SPUN MODALISA, foto con modelo" width="650" height="975" loading="lazy" decoding="async"><span class="badge">SUBLIMACIÓN</span></a>
+<h3><a href="productos/spun-manga-larga-nene.html" data-select-item="Manga larga Nene SPUN">Manga larga Nene SPUN</a></h3>
+<button type="button" class="copy-link" data-copy="productos/spun-manga-larga-nene.html" aria-label="Copiar link de Manga larga Nene SPUN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>Copiar link</span></button>
+<p class="meta">SPUN 100% poliéster · Talles 2–16</p>
+<div class="tiers"><p>Precio por cantidad</p><div><span>12–24 u.</span><b>$5.345</b></div><div><span>25–49 u.</span><b>$5.122</b></div><div><span>50–199 u.</span><b>$5.012</b></div><div class="best"><span>200+ u.</span><b>$4.737</b></div><p class="best-note">Mejor precio: <b>$4.737</b> c/u desde 200 unidades</p></div>
+<div class="card-act"><a class="btn btn-line" href="productos/spun-manga-larga-nene.html" data-select-item="Manga larga Nene SPUN">Ver ficha</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20interesado%20en%20Manga%20larga%20Nene%20SPUN%20y%20quisiera%20consultar%20por%20una%20compra%20mayorista." data-loc="catalogo" data-product="Manga larga Nene SPUN" aria-label="Consultar Manga larga Nene SPUN por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a></div>
+</article>
+</div>
+<div class="more"><button class="btn btn-dark" id="grid-more" hidden>Ver todos los productos</button></div>
+<span id="packs"></span>
+<div class="promo-sec" id="primera-compra" aria-labelledby="promo-t">
+<div class="promo-media"><img class="" src="img/campana/remeras-tonos-tierra-verdes-800.webp" srcset="img/campana/remeras-tonos-tierra-verdes-800.webp 800w, img/campana/remeras-tonos-tierra-verdes-1400.webp 1400w" sizes="(max-width:860px) 100vw, 45vw" alt="Remeras MODALISA en tonos tierra y verdes" width="800" height="600" loading="lazy" decoding="async"></div>
+<div class="promo-body">
+<p class="eyebrow">Beneficio exclusivo para nuevos clientes</p>
+<h2 id="promo-t">Tu primera compra tiene beneficios.</h2>
+<p class="lead">Todos los meses renovamos nuestros combos promocionales para que empieces a trabajar directo de fábrica con las mejores oportunidades.</p>
+<a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=5491128492979&amp;text=%C2%A1Hola%20MODALISA%21%20%F0%9F%91%8B%20Quiero%20realizar%20mi%20primera%20compra%20mayorista.%20%C2%BFMe%20podr%C3%ADan%20enviar%20los%20combos%20promocionales%20vigentes%20de%20este%20mes%3F" data-loc="promo_primera_compra"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>Quiero mi promoción</a>
+<p class="small">Consultá los combos vigentes de este mes.</p>
+</div>
+</div>
+<div class="vol" id="mayoristas">
+<button data-form="200"><span class="big">+200</span><b>Quiero comprar más de 200 remeras</b><small>Consultar →</small></button>
+<button data-form="500"><span class="big">+500</span><b>Quiero comprar más de 500 remeras</b><small>Consultar →</small></button>
+<button data-form="marca"><span class="big" aria-hidden="true">✦</span><b>Quiero fabricar mi marca con MODALISA</b><small>Consultar →</small></button>
+</div>
+</div>
 </section>
 
-<section class="close band">
- <div class="wrap">
-  <p class="q">"Estuvimos en tu lugar, sabemos lo que necesitás."</p>
-  <p>Válido hasta el 31 de diciembre o hasta agotar stock · WhatsApp 11 2849-2979</p>
- </div>
+<section class="sec reviews" id="opiniones" aria-labelledby="rev-t">
+<div class="wrap">
+<div class="sec-head"><div><p class="eyebrow">Opiniones reales de clientes</p><h2 class="h2" id="rev-t">La confianza no se promete.<br>Se construye.</h2></div>
+<p style="display:flex;align-items:center;gap:14px;margin:0"><span aria-hidden="true" style="font-size:26px;letter-spacing:4px">★★★★★</span><span style="max-width:240px">Emprendedores y marcas que eligen fabricar con MODALISA.</span></p></div>
+<div class="quotes" id="quotes" data-dots="quotes-dots"><figure class="quote"><span class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span><blockquote>“Genial atención, responsabilidad y ni hablar de la calidad de las prendas. Por eso se convirtió en mi proveedor hace más de 3 años.”</blockquote><figcaption>@noeliabusch</figcaption></figure><figure class="quote"><span class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span><blockquote>“Excelente atención y las prendas de primera calidad, se destacan por su prolijidad y terminaciones!”</blockquote><figcaption>Marian · @holacarola.ok</figcaption></figure><figure class="quote"><span class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</span><blockquote>“Siempre que puedo vuelvo a comprar porque la calidad es un 100% y la atención de Robert es un 1000%.”</blockquote><figcaption>@hey.mollyjones</figcaption></figure></div><div class="dots" id="quotes-dots" aria-hidden="true"></div>
+<div class="masonry collapsed" id="masonry" data-dots="rev-dots" aria-label="Capturas de opiniones de clientes"><figure data-zoom><img src="img/opiniones/opinion-06.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="381" height="241" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-10.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="445" height="302" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-07.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="443" height="202" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-05.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="421" height="522" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-17.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="426" height="301" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-02.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="467" height="391" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-18.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="487" height="423" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-12.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="420" height="318" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-14.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="463" height="450" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-20.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="485" height="342" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-01.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="413" height="317" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-03.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="352" height="233" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-04.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="395" height="317" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-08.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="447" height="280" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-09.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="456" height="313" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-11.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="370" height="278" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-13.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="456" height="337" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-15.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="470" height="342" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-16.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="441" height="302" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-19.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="443" height="372" loading="lazy" decoding="async"></figure><figure data-zoom><img src="img/opiniones/opinion-21.webp" alt="Opinión real de cliente de MODALISA (captura de Instagram)" width="478" height="318" loading="lazy" decoding="async"></figure></div><div class="rev-nav"><button type="button" class="rv-btn" data-rv="-1" aria-label="Opinión anterior">‹</button><span id="rev-count" aria-live="polite">1 / 21</span><button type="button" class="rv-btn" data-rv="1" aria-label="Opinión siguiente">›</button></div>
+<div class="more" style="gap:12px;flex-wrap:wrap"><button class="btn btn-line rev-more" id="rev-more">Ver las 21 opiniones</button><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Vi%20las%20opiniones%20de%20sus%20clientes%20y%20quisiera%20conocer%20sus%20precios%20mayoristas." data-loc="opiniones">Sumate a nuestros clientes</a></div>
+</div>
 </section>
 
-<script>
-{
-const TIERS=[
- {min:12,max:19,n:'Combo 12',u:8330},
- {min:20,max:49,n:'Combo 20',u:7840,b:'El más elegido'},
- {min:50,max:1000,n:'Combo 50',u:7590,b:'Mejor precio'}];
-const MINQ=12,MAXQ=1000;
-const UNI=[['Blanco'],['Negro'],['Gris melange'],['Rojo'],['Azul marino'],['Naranja'],['Amarillo'],['Rosa BB'],['Bordó'],['Verde militar'],['Arena'],['Chocolate'],['Verde pistacho'],['Verde inglés']];
-const MUJ=[['Blanco'],['Negro'],['Gris melange'],['Rojo']];
-const TU=['S','M','L','XL','XXL'],TM=['S','M','L','XL'];
-const END=new Date('2026-12-31T23:59:59-03:00').getTime();
-const $=id=>document.getElementById(id);
-const ars=n=>'$'+n.toLocaleString('es-AR');
-const slug=n=>n.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
-const tile=(p,l)=>l.map(c=>`<figure><img src="img/${p}-${slug(c[0])}.jpg" alt="Remera ${c[0]}" loading="lazy"><figcaption>${c[0]}</figcaption></figure>`).join('');
-$('mgU').innerHTML=tile('c',UNI);$('mgM').innerHTML=tile('w',MUJ);
-let rows=[];
+<section class="sec" style="padding-top:0" aria-label="Líneas de producto">
+<div class="wrap lines">
+<a class="line" href="#dtf" data-filter="algodon"><img src="img/productos/remera-rio-unisex/01.webp" alt="Remera Río de algodón con modelo" loading="lazy" width="900" height="1350" style="object-position:center 20%"><div><p class="eyebrow" style="color:#fff">Línea algodón</p><p class="t">DTF · Serigrafía · Vinilo textil · Bordado →</p><p>Prendas en algodón PREMIUM 24/1 y friza peinada</p></div></a>
+<a class="line" href="#spun" data-filter="sublimacion"><img src="img/productos/spun-manga-larga-mujer/01.webp" alt="Remera SPUN para sublimación con modelo" loading="lazy" width="650" height="975" style="object-position:center 20%"><div><p class="eyebrow" style="color:#fff">Línea sublimación</p><p class="t">SPUN 100% poliéster →</p><p>Para trabajos de sublimación · Adultos y niños</p></div></a>
+</div>
+</section>
 
-$('mq').innerHTML=Array(2).fill(['Promo Emprendedor','Solo diciembre','Combos MODALISA','Hasta el 31/12','Envíos a todo el país','Tu pedido en 24 hs'].map(t=>'<span>'+t+'</span>').join('<span>•</span>')+'<span>•</span>').join('');
+<section class="sec quality" aria-labelledby="q-t">
+<div class="wrap q-grid">
+<div class="q-text"><h2 class="h2" id="q-t">La calidad está en los detalles.</h2><p>No te lo contamos: te lo mostramos. Así terminamos cada prenda.</p>
+<ul class="q-list"><li>Cuello de rib</li><li>Algodón PREMIUM 24/1 y friza peinada</li><li>Tapa costura y tirillera de hombro a hombro en buzos</li><li>Prendas sin etiqueta de marca</li></ul></div>
+<img class="" src="img/campana/detalle-cuello-rib-800.webp" srcset="img/campana/detalle-cuello-rib-800.webp 800w, img/campana/detalle-cuello-rib-1400.webp 1400w" sizes="(max-width:860px) 100vw, 45vw" alt="Detalle del cuello de rib en remeras rosa y verde" width="800" height="1422" loading="lazy" decoding="async">
+<img class="low" src="img/campana/detalle-costuras-rib-800.webp" srcset="img/campana/detalle-costuras-rib-800.webp 800w, img/campana/detalle-costuras-rib-1400.webp 1400w" sizes="(max-width:860px) 100vw, 45vw" alt="Detalle de costuras y rib en remeras gris y naranja" width="800" height="1067" loading="lazy" decoding="async">
+</div>
+</section>
 
-const base=TIERS[0].u;
-$('cgrid').innerHTML=TIERS.map((c,i)=>`<button type="button" class="cb" data-i="${i}" aria-pressed="false">${c.b?`<span class="badge">${c.b}</span>`:''}<span class="nm">${c.n}</span><span class="qty">${c.max>=1000?c.min+'+':c.min+' a '+c.max} <small>remeras</small></span><span class="unit">${ars(c.u)} <small>c/u</small></span><span class="tot">Ej: ${c.min} remeras = ${ars(c.min*c.u)}</span>${c.u<base?`<span class="save">Ahorrás ${ars(base-c.u)} por remera</span>`:'<span class="save" style="color:var(--mut)">Para arrancar tu marca</span>'}<span class="pick"><span>Elegir este combo</span></span></button>`).join('');
+<section class="sec" aria-labelledby="col-t">
+<div class="wrap colors">
+<img class="" src="img/campana/composicion-multicolor-800.webp" srcset="img/campana/composicion-multicolor-800.webp 800w, img/campana/composicion-multicolor-1400.webp 1400w" sizes="(max-width:860px) 100vw, 45vw" alt="Composición de remeras MODALISA en muchos colores" width="800" height="1067" loading="lazy" decoding="async">
+<div><h2 id="col-t">Tu creatividad no tiene un solo color.</h2>
+<p class="lead" style="margin:0;max-width:520px">Explorá nuestra variedad de colores y encontrá las prendas que mejor representan tu proyecto. La Remera Río viene en 15 colores; los colores disponibles varían según cada producto.</p>
+<a class="btn btn-dark" href="productos/remera-rio-unisex.html" style="align-self:flex-start">Ver colores de la Remera Río</a>
+<img class="wide" src="img/campana/remeras-superpuestas-colores-800.webp" srcset="img/campana/remeras-superpuestas-colores-800.webp 800w, img/campana/remeras-superpuestas-colores-1400.webp 1400w" sizes="(max-width:860px) 100vw, 45vw" alt="Remeras de colores superpuestas" width="800" height="1422" loading="lazy" decoding="async"></div>
+</div>
+</section>
 
-const totalQ=()=>rows.reduce((a,r)=>a+r.q,0);
-const tierOf=q=>[...TIERS].reverse().find(t=>q>=t.min)||null;
-function setTotal(target){let q=totalQ();
- if(!rows.length){rows.push({m:'Unisex',c:'Negro',t:'M',q:target});return}
- if(q<target){rows[rows.length-1].q+=target-q;return}
- while(q>target&&rows.length){const r=rows[rows.length-1],ex=q-target;if(r.q>ex){r.q-=ex;q=target}else{q-=r.q;rows.pop()}}}
-function pick(i){const t=TIERS[i],q=totalQ();if(q<t.min||q>t.max)setTotal(t.min);render();
- $('armar').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
-document.querySelectorAll('.cb').forEach(b=>b.addEventListener('click',()=>pick(+b.dataset.i)));
+<section class="sec" style="background:var(--calido)" aria-labelledby="seg-t">
+<div class="wrap"><h2 class="h2" id="seg-t" style="margin-bottom:28px">Tu negocio. Nuestra fabricación.</h2><div class="segs"><div class="seg"><b>ESTAMPADORES</b><span>DTF, serigrafía y sublimación.</span>
+<div class="seg-links"><a href="#dtf" data-filter="algodon" data-loc="seg_estampadores">Línea algodón · DTF y serigrafía →</a><a href="#spun" data-filter="sublimacion" data-loc="seg_estampadores">Línea SPUN · sublimación →</a></div></div>
+<div class="seg"><b>MARCAS PROPIAS</b><span>Prendas lisas sin etiqueta.</span>
+<div class="seg-links"><a href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Estoy%20desarrollando%20mi%20marca%20de%20indumentaria%20y%20quisiera%20conocer%20sus%20productos%20mayoristas." data-loc="seg_marcas">Hablar con un asesor →</a><button type="button" data-form="marca" class="seg-btn">Quiero fabricar mi marca →</button></div></div>
+<div class="seg"><b>EMPRENDEDORES</b><span>Empezá y hacé crecer tu negocio.</span>
+<div class="seg-links"><a href="#catalogo" data-filter="todos" data-loc="seg_emprendedores">Ver catálogo y precios →</a><a href="guia.html" data-loc="seg_emprendedores">Guía gratuita para emprendedores →</a></div></div></div></div>
+</section>
 
-function opts(list,v,col){return list.map(x=>{const n=col?x[0]:x;return `<option${n===v?' selected':''}>${n}</option>`}).join('')}
-function render(){
- const tq=totalQ(),t=tierOf(tq),next=TIERS.find(x=>x.min>tq);
- document.querySelectorAll('.cb').forEach(b=>{const on=t===TIERS[+b.dataset.i];b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);b.querySelector('.pick span').textContent=on?'Tu combo':'Elegir este combo'});
- $('rows').innerHTML=rows.map((r,i)=>{const cl=r.m==='Mujer'?MUJ:UNI,tl=r.m==='Mujer'?TM:TU;
-  return `<div class="row" data-i="${i}"><select data-k="m" aria-label="Modelo">${opts(['Unisex','Mujer'],r.m)}</select><div class="c-color"><img class="th" src="img/${r.m==='Mujer'?'w':'c'}-${slug(r.c)}.jpg" alt="Remera ${r.c}"><select data-k="c" aria-label="Color">${opts(cl,r.c,1)}</select></div><select data-k="t" aria-label="Talle">${opts(tl,r.t)}</select><div class="step"><button type="button" data-a="-" aria-label="Restar">−</button><input type="number" inputmode="numeric" min="1" max="${MAXQ}" value="${r.q}" data-k="q" aria-label="Cantidad"><button type="button" data-a="+" aria-label="Sumar">+</button></div><button type="button" class="del" data-a="x" aria-label="Quitar">×</button></div>`}).join('');
- $('empty').style.display=rows.length?'none':'block';
- $('plbl').textContent=t?`${tq} remeras · ${t.n} a ${ars(t.u)} c/u`:`${tq} remeras`;
- $('pfalta').textContent=tq<MINQ?`Mínimo ${MINQ}: te faltan ${MINQ-tq}`:tq>=MAXQ?`Máximo ${MAXQ} por pedido`:next?`Sumá ${next.min-tq} más y pagás ${ars(next.u)} c/u`:'¡Tenés el mejor precio!';
- const pct=!t?tq/MINQ:next?(tq-t.min)/(next.min-t.min):1;
- $('bari').style.width=Math.min(100,pct*100)+'%';$('bar').classList.toggle('ok',!!t&&!next);
- $('add').disabled=tq>=MAXQ;$('add').style.opacity=$('add').disabled?.5:1;
- $('bsub').textContent='Sumá colores, talles y cantidades. El precio se ajusta solo según el total.';
- $('sdet').textContent=t?`${tq} × ${ars(t.u)} · ${t.n}`:`Mínimo ${MINQ} remeras`;
- $('stot').textContent=ars(t?tq*t.u:0);
- const ok=!!t;$('wa').setAttribute('aria-disabled',!ok);
- $('hint').textContent=ok?'Te respondemos y te pasamos los datos de pago para reservar.':`Sumá al menos ${MINQ} remeras para reservar.`;
- $('wa').href=ok?'https://wa.me/5491128492979?text='+encodeURIComponent(msg(tq,t)):'#';
-}
-function msg(tq,t){const L=rows.map(r=>`• ${r.q} ${r.m} ${r.c} talle ${r.t}`).join('\n');
- return `¡Hola MODALISA! Quiero reservar ${tq} remeras con el precio del ${t.n} (${ars(t.u)} c/u, total ${ars(tq*t.u)}).\n\n${L}\n\nNombre: ${$('nom').value||'-'}\nLocalidad: ${$('loc').value||'-'}\nTécnica: ${$('tec').value}\nEntrega: ${$('ent').value}`}
+<section class="sec" id="nosotros" aria-labelledby="about-t">
+<div class="wrap about">
+<div><h2 id="about-t">No somos intermediarios. Somos fabricantes.</h2>
+<p class="tagline">“Estuvimos en tu lugar, sabemos lo que necesitás.”</p>
+<p class="lead" style="margin:0 0 24px">Fabricamos prendas lisas sin etiqueta para que emprendedores y marcas creen su propia identidad. Atendemos desde Buenos Aires, con puntos de retiro en Lomas del Mirador (Zona Oeste) y Quilmes (Zona Sur), y enviamos a todo el país.</p>
+<a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Quisiera%20conocer%20sus%20productos%20y%20precios%20mayoristas." data-loc="nosotros">Hablar con MODALISA</a></div>
+<div class="about-media" data-fabrica>
+<!-- FOTOS DE FABRICACIÓN: reemplazar estas 2 imágenes por fotos reales de corte, confección y producción (img/fabrica/). Admite 2 o 4 fotos. -->
+<img class="" src="img/campana/remeras-tonos-tierra-verdes-800.webp" srcset="img/campana/remeras-tonos-tierra-verdes-800.webp 800w, img/campana/remeras-tonos-tierra-verdes-1400.webp 1400w" sizes="(max-width:860px) 100vw, 45vw" alt="Remeras MODALISA en tonos tierra y verdes" width="800" height="600" loading="lazy" decoding="async"><img class="" src="img/campana/remeras-superpuestas-colores-800.webp" srcset="img/campana/remeras-superpuestas-colores-800.webp 800w, img/campana/remeras-superpuestas-colores-1400.webp 1400w" sizes="(max-width:860px) 100vw, 45vw" alt="Remeras de colores apiladas" width="800" height="1422" loading="lazy" decoding="async">
+</div>
+</div>
+</section>
 
-$('rows').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;const r=rows[+e.target.closest('.row').dataset.i];
- if(k==='q'){const others=totalQ()-r.q;let v=parseInt(e.target.value,10);if(!(v>=1))v=1;r.q=Math.min(v,MAXQ-others)}
- else{r[k]=e.target.value;if(k==='m'){const cl=r.m==='Mujer'?MUJ:UNI,tl=r.m==='Mujer'?TM:TU;if(!cl.some(x=>x[0]===r.c))r.c=cl[0][0];if(!tl.includes(r.t))r.t='M'}}
- render()});
-$('rows').addEventListener('click',e=>{const a=e.target.dataset.a;if(!a)return;const i=+e.target.closest('.row').dataset.i,r=rows[i];
- if(a==='+'&&totalQ()<MAXQ)r.q++;if(a==='-'){r.q--;if(r.q<1)rows.splice(i,1)}if(a==='x')rows.splice(i,1);render()});
-$('add').addEventListener('click',()=>{const tq=totalQ();if(tq>=MAXQ)return;const last=rows[rows.length-1];
- rows.push({m:last?last.m:'Unisex',c:'Blanco',t:'L',q:tq<MINQ?MINQ-tq:Math.min(5,MAXQ-tq)});render()});
-['nom','loc','tec','ent'].forEach(id=>$(id).addEventListener('input',render));
+<section class="sec" id="como-comprar" style="border-top:1px solid var(--gris-claro)" aria-labelledby="how-t">
+<div class="wrap"><h2 class="h2" id="how-t" style="margin-bottom:36px">Cómo comprar</h2>
+<ol class="steps"><li><span class="n">01</span><div><b>ELEGÍ TUS PRENDAS</b><br><span>Explorá nuestro catálogo, modelos, talles y colores.</span></div></li>
+<li><span class="n">02</span><div><b>CONSULTANOS POR WHATSAPP</b><br><span>Contanos qué productos y cantidades necesitás.</span></div></li>
+<li><span class="n">03</span><div><b>COORDINÁ TU COMPRA</b><br><span>Confirmamos las condiciones comerciales y coordinamos la operación.</span></div></li></ol></div>
+</section>
 
-document.querySelectorAll('.cblock').forEach(w=>{const c=w.querySelector('.car'),go=d=>c.scrollBy({left:d*c.clientWidth*.8,behavior:'smooth'});
- w.querySelector('.prev').addEventListener('click',()=>go(-1));w.querySelector('.next').addEventListener('click',()=>go(1));
- c.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}})});
+<section class="sec" style="padding-top:0" aria-labelledby="guide-t">
+<div class="wrap"><div class="guide"><div style="max-width:640px"><p class="eyebrow">Guía gratuita</p><h2 id="guide-t">¿Querés crear tu propia marca de ropa?</h2><p class="lead" style="margin:0">Aprendé cómo dar tus primeros pasos en el negocio de la indumentaria con nuestra guía gratuita para emprendedores.</p></div>
+<a class="btn btn-dark" href="guia.html" data-loc="home_seccion_guia">Acceder a la guía gratuita</a></div></div>
+</section>
 
-function tick(){let d=Math.max(0,END-Date.now());if(!d){$('end').style.display='block';$('fire').classList.add('over')}
- const p=n=>String(n).padStart(2,'0');$('cd').textContent=Math.floor(d/864e5);$('ch').textContent=p(Math.floor(d/36e5)%24);$('cm').textContent=p(Math.floor(d/6e4)%60);$('cs').textContent=p(Math.floor(d/1e3)%60)}
-tick();setInterval(tick,1000);
-addEventListener('scroll',()=>$('fire').classList.toggle('sc',scrollY>40),{passive:true});render();
-}
+<section class="sec" id="preguntas" style="background:var(--calido)" aria-labelledby="faq-t">
+<div class="wrap faq"><h2 class="h2" id="faq-t" style="margin-bottom:28px">Preguntas frecuentes</h2><details><summary>¿Cómo hago un pedido?</summary><p>Podés hacer tu pedido por <a href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Quisiera%20conocer%20sus%20productos%20y%20precios%20mayoristas." data-loc="faq"><u>WhatsApp</u></a>, <a href="https://www.instagram.com/modalisa.ok/"><u>Instagram</u></a> o Facebook — donde te sea más cómodo lo recepcionamos.</p></details><details><summary>Mínimo de compra</summary><p>El mínimo de compra es de 12 unidades. Podés surtirlas entre todos nuestros productos como más te convenga.</p></details><details><summary>¿Cómo funcionan los precios por volumen?</summary><p>Cada producto tiene su tabla de precios por cantidad: cuantas más unidades sumás en tu pedido, menor es el precio por unidad. Las escalas están en cada producto del catálogo y en su ficha.</p></details><details><summary>¿Puedo combinar talles y colores?</summary><p>Sí. Podés surtir tu pedido entre todos nuestros productos como más te convenga.</p></details><details><summary>¿Las prendas tienen etiqueta?</summary><p>No. Nuestras prendas no tienen etiqueta de marca, para que las personalices con la identidad de tu proyecto.</p></details><details><summary>¿Qué productos sirven para DTF?</summary><p>La línea algodón (algodón PREMIUM 24/1 y friza peinada) es la indicada para DTF, serigrafía, vinilo textil y bordado.</p></details><details><summary>¿Qué productos sirven para sublimación?</summary><p>La línea SPUN, 100% poliéster, ideal para sublimar. Hay talles de adulto y de niño.</p></details><details><summary>¿Cómo consulto los talles?</summary><p>Cada ficha de producto tiene su tabla de talles con ancho y largo. Tocala para verla en grande.</p></details><details><summary>Envíos y retiro</summary><p>Enviamos a todo el país. El envío es a cargo del comprador/a. Trabajamos con Via Cargo, Send Box, Ruta Cargo y otras. También tenemos motomensajería con pago en efectivo. Puntos de retiro: Lomas del Mirador — Zona Oeste · Quilmes — Zona Sur.</p></details><details><summary>Formas de pago</summary><p>Podés abonar en efectivo al retirar o al recibir con nuestra motomensajería. También podés transferir o depositar a nuestra cuenta bancaria.</p></details></div>
+</section>
 
-</script>
-</body>
-</html>
+<section class="closing" aria-labelledby="close-t">
+<div class="wrap"><p class="eyebrow" style="color:#9A9A9A">MODALISA · Fábrica textil mayorista</p><h2 id="close-t">Tu negocio merece un proveedor a la altura.</h2><p>Comprá directo de fábrica. Prendas premium, precios mayoristas y atención personalizada.</p>
+<div class="ctas"><a class="btn btn-light" href="#catalogo">Ver productos y precios</a><a class="btn btn-line-w" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Quiero%20trabajar%20con%20ustedes%3A%20quisiera%20conocer%20sus%20productos%20y%20precios%20mayoristas." data-loc="cierre">Trabajá con nosotros</a></div></div>
+</section>
+</main>
+<footer class="ftr" id="contacto">
+<div class="wrap ftr-in">
+<div><img src="img/marca/logo-modalisa-blanco.png" alt="MODALISA" width="871" height="118" loading="lazy"><p style="margin:0;line-height:1.6">Fábrica de prendas lisas sin etiqueta, por mayor. Estuvimos en tu lugar, sabemos lo que necesitás.</p></div>
+<div><b>Catálogo</b><br><a href="#dtf">Línea algodón</a><br><a href="#spun">Línea sublimación</a><br><a href="#primera-compra">Promoción primera compra</a></div>
+<div><b>Mayoristas</b><br><a href="#como-comprar">Cómo comprar</a><br><a href="#preguntas">Preguntas frecuentes</a><br><a href="guia.html" data-loc="footer">Guía para emprendedores</a></div>
+<div><b>Contacto</b><br><a href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Quisiera%20conocer%20sus%20productos%20y%20precios%20mayoristas." data-loc="footer">WhatsApp 11 2849-2979</a><br><a href="https://www.instagram.com/modalisa.ok/" rel="noopener">Instagram @modalisa.ok</a><br><span>Retiro: Lomas del Mirador (Zona Oeste) · Quilmes (Zona Sur)</span></div>
+</div>
+<p class="wrap legal">© 2026 MODALISA · Buenos Aires, Argentina</p>
+</footer>
+<a class="fab" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Quisiera%20conocer%20sus%20productos%20y%20precios%20mayoristas." data-loc="flotante" aria-label="Consultar por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a>
+<button type="button" class="to-top" id="to-top" aria-label="Volver arriba" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<div class="mbar"><a class="btn btn-line" href="#catalogo">Catálogo</a><a class="btn btn-wa" href="https://wa.me/5491128492979?text=Hola%20MODALISA.%20Quisiera%20conocer%20sus%20productos%20y%20precios%20mayoristas." data-loc="barra_movil">WhatsApp</a></div>
+<dialog id="lightbox" class="lightbox" aria-label="Imagen ampliada"><button class="x" data-close aria-label="Cerrar">×</button><div class="lb-scroll"><img src="data:," alt=""></div><p class="lb-hint">Tocá la imagen para ampliarla</p></dialog>
+<dialog id="form-dlg" aria-labelledby="form-tipo"><form class="dlg" method="dialog" novalidate>
+<button type="button" class="x" data-close aria-label="Cerrar">×</button>
+<p class="eyebrow" style="margin:0">Pedido por volumen</p><h2 id="form-tipo">Pedido mayor a 200 unidades</h2>
+<p class="small">Completá tus datos y te contactamos por WhatsApp.</p>
+<label>Nombre y apellido *<input id="f-nombre" autocomplete="name" required></label>
+<label>WhatsApp *<input id="f-wpp" type="tel" autocomplete="tel" inputmode="tel" required></label>
+<label>Instagram de tu marca<input id="f-ig"></label>
+<label>Mail<input id="f-mail" type="email" autocomplete="email"></label>
+<p class="err" id="f-err" role="alert"></p>
+<button class="btn btn-wa" type="submit">Enviar por WhatsApp →</button>
+</form></dialog>
+<script src="assets/site.js" defer></script>
+</body></html>
